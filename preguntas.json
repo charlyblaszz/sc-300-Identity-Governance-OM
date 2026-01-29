@@ -1,0 +1,1030 @@
+[
+  {
+  "id": 1,
+  "pregunta": "Necesitas resolver el problema de las invitaciones de usuarios invitados.\n\n¿Qué deberías hacer para el inquilino de Azure AD?",
+  "opciones": {
+    "A": "Configurar los ajustes de evaluación de acceso continuo.",
+    "B": "Configurar una directiva de Acceso Condicional.",
+    "C": "Configurar los ajustes de revisiones de acceso.",
+    "D": "Modificar la configuración de colaboración externa."
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "La configuración de colaboración externa en Azure AD controla directamente cómo se envían y administran las invitaciones de usuarios invitados (B2B), incluyendo quién puede invitar y qué permisos tienen los usuarios externos.\n\nLa opción A no es correcta porque la evaluación de acceso continuo se usa para responder a cambios en tiempo real durante el acceso, no para gestionar invitaciones.\n\nLa opción B es incorrecta porque el Acceso Condicional controla el acceso después de la autenticación, no el proceso de invitación.\n\nLa opción C tampoco es correcta ya que las revisiones de acceso sirven para auditar y validar accesos existentes, no para resolver problemas de invitación."
+},
+{
+  "id": 2,
+  "pregunta": "Tienes una suscripción de Microsoft 365 que está incorporada a Microsoft Entra Permissions Management.\n\nNecesitas identificar identidades administradas a las que se les han asignado permisos y eliminar cualquier permiso que no se haya utilizado durante 90 días. La solución debe minimizar el esfuerzo administrativo.\n\n¿Qué deberías hacer en el portal de Entra Permissions Management?",
+  "opciones": {
+    "A": "Configurar una regla de Autopilot.",
+    "B": "Programar un informe de análisis de permisos.",
+    "C": "Desde Microsoft Entra Insights, revisar los principales de servicio con asignaciones de roles con privilegios.",
+    "D": "Ejecutar una consulta de auditoría."
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Programar un informe de análisis de permisos permite identificar automáticamente identidades administradas con permisos asignados y detectar permisos que no se han utilizado durante un periodo específico, como 90 días, con un esfuerzo administrativo mínimo.\n\nLa opción A no es correcta porque las reglas de Autopilot se enfocan en la remediación automática, pero primero es necesario identificar el uso de permisos.\n\nLa opción C requiere revisión manual y no minimiza el esfuerzo administrativo.\n\nLa opción D solo proporciona información de auditoría y no ofrece un mecanismo directo y automatizado para identificar permisos no utilizados."
+},
+{
+  "id": 3,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene dos usuarios llamados User1 y User2.\n\nPlaneas realizar las siguientes acciones:\n\n- Crear un grupo llamado Group1.\n- Agregar User1 y User2 a Group1.\n- Asignar roles de Microsoft Entra a Group1.\n\nNecesitas crear Group1.\n\n¿Qué dos configuraciones puedes usar? Cada respuesta correcta presenta una solución completa.\n\nNOTA: Cada selección correcta vale un punto.",
+  "opciones": {
+    "A": "Tipo de grupo: Microsoft 365\nTipo de pertenencia: Asignada",
+    "B": "Tipo de grupo: Seguridad\nTipo de pertenencia: Asignada",
+    "C": "Tipo de grupo: Seguridad\nTipo de pertenencia: Usuario dinámico",
+    "D": "Tipo de grupo: Microsoft 365\nTipo de pertenencia: Usuario dinámico",
+    "E": "Tipo de grupo: Seguridad\nTipo de pertenencia: Dispositivo dinámico"
+  },
+  "respuestaCorrecta": ["A", "B"],
+  "explicacion": "Para asignar roles de Microsoft Entra a un grupo, el grupo debe tener pertenencia asignada. Tanto los grupos de Microsoft 365 como los grupos de seguridad admiten la asignación de roles cuando la pertenencia es asignada.\n\nLas opciones C y D no son correctas porque los grupos con pertenencia dinámica no admiten la asignación de roles administrativos.\n\nLa opción E no es correcta porque la pertenencia dinámica de dispositivos no es válida para asignar roles a usuarios."
+},
+{
+  "id": 4,
+  "pregunta": "Nota: Esta pregunta es parte de una serie de preguntas que presentan el mismo escenario. Cada pregunta de la serie contiene una solución única que podría cumplir los objetivos establecidos. Algunos conjuntos de preguntas pueden tener más de una solución correcta, mientras que otros podrían no tener una solución correcta.\n\nDespués de responder una pregunta en esta sección, NO podrás volver a ella. Como resultado, estas preguntas no aparecerán en la pantalla de revisión.\n\nUsas Azure Monitor para analizar los registros de actividad de Microsoft Entra ID.\n\nRecibes más de 100 alertas por correo electrónico cada día por intentos fallidos de inicio de sesión de usuarios de Microsoft Entra ID.\n\nNecesitas asegurarte de que un nuevo administrador de seguridad reciba las alertas en lugar de ti.\n\nSolución: Desde Azure Monitor, modificas el grupo de acciones.\n\n¿Esto cumple el objetivo?",
+  "opciones": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Modificar el grupo de acciones en Azure Monitor permite cambiar los destinatarios de las alertas, como las notificaciones por correo electrónico. Al actualizar el grupo de acciones para incluir al nuevo administrador de seguridad y quitarte a ti, las alertas se enviarán a la persona correcta.\n\nPor lo tanto, la solución propuesta sí cumple el objetivo."
+},
+{
+  "id": 5,
+  "pregunta": "Nota: Esta pregunta es parte de una serie de preguntas que presentan el mismo escenario. Cada pregunta de la serie contiene una solución única que podría cumplir los objetivos establecidos. Algunos conjuntos de preguntas pueden tener más de una solución correcta, mientras que otros podrían no tener una solución correcta.\n\nDespués de responder una pregunta en esta sección, NO podrás volver a ella. Como resultado, estas preguntas no aparecerán en la pantalla de revisión.\n\nTienes un inquilino de Microsoft 365.\n\nTienes 100 administradores de TI que están organizados en 10 departamentos.\n\nCreas la revisión de acceso que se muestra en la exhibición. (Haz clic en la pestaña Exhibición).\n\nDescubres que todas las solicitudes de revisión de acceso son recibidas por Megan Bowen.\n\nNecesitas asegurarte de que el gerente de cada departamento reciba las revisiones de acceso de su respectivo departamento.\n\nSolución: Modificas las propiedades de las cuentas de usuario de los administradores de TI.\n\n¿Esto cumple el objetivo?",
+  "imagen": "img/pregunta5.png",
+  "opciones": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "En las revisiones de acceso configuradas con el revisor establecido como Manager, Microsoft Entra ID envía las solicitudes al gerente definido en el atributo de administrador (manager) del perfil de cada usuario. Si todas las solicitudes llegan a Megan Bowen, significa que ella está configurada como administradora de los usuarios.\n\nAl modificar las propiedades de las cuentas de usuario de los administradores de TI para asignar correctamente a cada gerente de departamento, las solicitudes de revisión se enviarán al gerente correspondiente. Por lo tanto, la solución sí cumple el objetivo."
+},
+{
+  "id": 6,
+  "pregunta": "Tienes una suscripción de Azure que está vinculada a un inquilino de Microsoft Entra. El inquilino contiene los grupos que se muestran en la siguiente tabla.\n\nNombre | Tipo | Tipo de pertenencia | Seguridad habilitada | Asignación de roles permitida\nGroup1 | Seguridad | Asignada | Sí | No\nGroup2 | Seguridad | Asignada | Sí | Sí\nGroup3 | Microsoft 365 | Asignada | Sí | Sí\nGroup4 | Microsoft 365 | Asignada | No | No\n\n¿Qué grupos puedes administrar usando Privileged Identity Management (PIM)?",
+  "opciones": {
+    "A": "Solo Group2",
+    "B": "Solo Group1 y Group2",
+    "C": "Solo Group2 y Group4",
+    "D": "Solo Group1, Group2 y Group3",
+    "E": "Group1, Group2, Group3 y Group4"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Privileged Identity Management (PIM) para grupos permite administrar grupos que estén habilitados para seguridad y tengan pertenencia asignada. Tanto los grupos de seguridad como los grupos de Microsoft 365 pueden ser administrados por PIM siempre que cumplan estos requisitos.\n\nGroup1 es un grupo de seguridad con seguridad habilitada.\nGroup2 es un grupo de seguridad con asignación de roles permitida.\nGroup3 es un grupo de Microsoft 365 con seguridad habilitada.\n\nGroup4 no tiene la seguridad habilitada, por lo que no puede administrarse con PIM.\nPor ello, la respuesta correcta es Solo Group1, Group2 y Group3."
+},
+{
+  "id": 7,
+  "pregunta": "Creas un espacio de trabajo de Log Analytics.\n\nNecesitas implementar los requisitos técnicos para auditoría.\n\n¿Qué deberías configurar en Microsoft Entra ID?",
+  "opciones": {
+    "A": "Identidad de la empresa",
+    "B": "Configuración de diagnósticos",
+    "C": "Identidades externas",
+    "D": "Registros de aplicaciones"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Para enviar registros de auditoría y de inicio de sesión de Microsoft Entra ID a un espacio de trabajo de Log Analytics, es necesario configurar la configuración de diagnósticos. Esta opción permite exportar los registros requeridos para cumplir con los requisitos de auditoría.\n\nLas otras opciones no están relacionadas con la recopilación ni el envío de registros de auditoría."
+},
+{
+  "id": 8,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5.\n\nTienes una suscripción de Azure que está vinculada a un inquilino de Microsoft Entra. El inquilino contiene un usuario llamado User1.\n\nPlaneas implementar Microsoft Entra Permissions Management.\n\nNecesitas asegurarte de que User1 pueda incorporar la suscripción de Azure a Permissions Management. La solución debe seguir el principio de privilegio mínimo.\n\n¿Qué rol de Microsoft Entra deberías asignar a User1?",
+  "opciones": {
+    "A": "Administrador de Permissions Management",
+    "B": "Administrador global",
+    "C": "Administrador de seguridad",
+    "D": "Administrador de aplicaciones"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "El rol Administrador de Permissions Management permite incorporar suscripciones de Azure y administrar Microsoft Entra Permissions Management sin conceder privilegios adicionales innecesarios.\n\nEl rol Administrador global otorgaría más permisos de los requeridos y no sigue el principio de privilegio mínimo.\n\nLos roles Administrador de seguridad y Administrador de aplicaciones no tienen los permisos necesarios para incorporar una suscripción a Permissions Management.\n\nPor lo tanto, la opción correcta es Administrador de Permissions Management."
+},
+{
+  "id": 9,
+  "pregunta": "Tienes una suscripción de Azure que contiene un grupo llamado Group1 y dos usuarios llamados User1 y User2. User1 es miembro de Group1.\n\nRegistras una aplicación empresarial llamada App1.\n\nHabilitas el acceso de autoservicio a aplicaciones para App1 y configuras los siguientes ajustes:\n\n- Permitir que los usuarios soliciten acceso a esta aplicación: Sí\n- A qué grupo se deben agregar los usuarios asignados: Group1\n- Requerir aprobación antes de conceder acceso a esta aplicación: Sí\n- Quién está permitido para aprobar el acceso a esta aplicación: User2\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.\n\nNOTA: Cada selección correcta vale un punto.",
+  "opciones": {
+    "A": "User1 debe solicitar acceso a App1 antes de poder usar la aplicación.",
+    "B": "Si User2 solicita acceso a App1, será agregado a Group1 automáticamente.",
+    "C": "User2 puede aprobar solicitudes de App1 usando el centro de administración de Microsoft Entra."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "No",
+    "C": "Sí"
+  },
+  "explicacion": "User1 debe solicitar acceso porque el acceso de autoservicio está habilitado y el acceso a la aplicación requiere aprobación, incluso si el usuario ya es miembro del grupo.\n\nUser2 no será agregado automáticamente a Group1 al solicitar acceso; la pertenencia al grupo ocurre solo después de que la solicitud ha sido aprobada.\n\nUser2 puede aprobar solicitudes de acceso a App1 desde el centro de administración de Microsoft Entra porque está configurado explícitamente como aprobador."
+},
+{
+  "id": 10,
+  "pregunta": "Tienes un inquilino de Microsoft Entra llamado contoso.com.\n\nImplementas la administración de derechos (entitlement management) para proporcionar acceso a recursos a usuarios de una empresa llamada Fabrikam, Inc. Fabrikam usa un dominio llamado fabrikam.com.\n\nLos usuarios de Fabrikam deben eliminarse automáticamente del inquilino cuando el acceso ya no sea necesario.\n\nNecesitas configurar los siguientes ajustes:\n\n- Bloquear que el usuario externo inicie sesión en este directorio: No\n- Eliminar usuario externo: Sí\n- Número de días antes de eliminar al usuario externo de este directorio: 90\n\n¿Qué deberías configurar en la hoja de Identity Governance?",
+  "opciones": {
+    "A": "Paquetes de acceso",
+    "B": "Configuración de la administración de derechos",
+    "C": "Términos de uso",
+    "D": "Configuración de revisiones de acceso"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "La eliminación automática de usuarios externos cuando ya no se requiere el acceso se configura en la sección de administración de derechos (entitlement management settings) dentro de Identity Governance.\n\nLos paquetes de acceso controlan qué recursos se asignan, pero no las reglas globales de eliminación de usuarios.\n\nLos términos de uso y las revisiones de acceso no controlan la eliminación automática de usuarios externos del inquilino.\n\nPor lo tanto, la opción correcta es Configuración de la administración de derechos."
+},
+{
+  "id": 11,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene un usuario llamado User1.\n\nNecesitas asegurarte de que User1 pueda administrar roles de Microsoft Entra. La solución debe usar el principio de privilegio mínimo.\n\n¿Qué rol deberías asignar a User1?",
+  "opciones": {
+    "A": "Administrador de roles con privilegios",
+    "B": "Administrador de Identity Governance",
+    "C": "Administrador de usuarios",
+    "D": "Administrador de acceso de usuarios"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "El rol Administrador de roles con privilegios permite administrar y asignar roles de Microsoft Entra, cumpliendo con el principio de privilegio mínimo.\n\nEl rol Administrador global otorgaría más permisos de los necesarios.\n\nLos roles Administrador de usuarios y Administrador de acceso de usuarios no tienen permisos para administrar roles de Microsoft Entra.\n\nPor lo tanto, la opción correcta es Administrador de roles con privilegios."
+},
+{
+  "id": 12,
+  "pregunta": "Tienes un inquilino de Microsoft Entra llamado contoso.com que contiene un usuario llamado User1.\n\nUser1 tiene los dispositivos que se muestran en la siguiente tabla.\n\nNombre | Plataforma | Registrado en contoso.com\nDevice1 | Windows 10 | Sí\nDevice2 | Windows 10 | No\nDevice3 | iOS | Sí\n\nEl 5 de noviembre de 2020, creas y aplicas términos de uso en contoso.com que tienen la siguiente configuración:\n\n- Nombre: Terms1\n- Nombre para mostrar: Términos de uso de Contoso\n- Requerir que los usuarios expandan los términos de uso: Activado\n- Requerir que los usuarios den su consentimiento en cada dispositivo: Activado\n- Expirar consentimientos: Activado\n- La expiración comienza el: 10 de diciembre de 2020\n- Frecuencia: Mensual\n\nEl 15 de noviembre de 2020, User1 acepta Terms1 en Device3.\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "El 20 de noviembre de 2020, User1 puede aceptar Terms1 en Device1.",
+    "B": "El 11 de diciembre de 2020, User1 puede aceptar Terms1 en Device2.",
+    "C": "El 7 de diciembre de 2020, User1 puede aceptar Terms1 en Device3."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "Sí",
+    "C": "No"
+  },
+  "explicacion": "Device1 está registrado en contoso.com y requiere consentimiento por dispositivo, por lo que User1 puede aceptar los términos en un dispositivo diferente el 20 de noviembre de 2020.\n\nDevice2 no está registrado en contoso.com, pero los términos de uso pueden aceptarse desde dispositivos no registrados, por lo que User1 puede aceptarlos el 11 de diciembre de 2020.\n\nUser1 aceptó Terms1 en Device3 el 15 de noviembre de 2020 y los consentimientos expiran mensualmente a partir del 10 de diciembre de 2020. El 7 de diciembre de 2020 el consentimiento aún es válido, por lo que no se requiere una nueva aceptación en Device3."
+},
+{
+  "id": 13,
+  "pregunta": "Tienes 2,500 usuarios a los que se les han asignado licencias de Microsoft Office 365 Enterprise E3. Las licencias están asignadas a usuarios individuales.\n\nDesde la hoja Grupos en el centro de administración de Microsoft Entra, asignas licencias de Microsoft Office 365 Enterprise E5 a un grupo que incluye a todos los usuarios.\n\nNecesitas quitar las licencias de Office 365 Enterprise E3 de los usuarios usando la menor cantidad de esfuerzo administrativo.\n\n¿Qué deberías usar?",
+  "opciones": {
+    "A": "El cmdlet Set-MgUserLicense",
+    "B": "La hoja de Identity Governance en el centro de administración de Microsoft Entra",
+    "C": "El cmdlet Set-WindowsProductKey",
+    "D": "La hoja de unidades administrativas en el centro de administración de Microsoft Entra"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Las licencias E3 están asignadas directamente a usuarios individuales, por lo que deben eliminarse de forma masiva. El cmdlet Set-MgUserLicense permite quitar licencias a múltiples usuarios de manera automatizada y con el menor esfuerzo administrativo.\n\nIdentity Governance y las unidades administrativas no se usan para administrar asignaciones directas de licencias.\n\nEl cmdlet Set-WindowsProductKey no está relacionado con la administración de licencias de Microsoft 365.\n\nPor lo tanto, la opción correcta es el cmdlet Set-MgUserLicense."
+},
+{
+  "id": 14,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Tipo\nUser1 | Miembro\nUser2 | Invitado\nUser3 | Miembro\n\nEl inquilino contiene los grupos de Microsoft 365 que se muestran en la siguiente tabla.\n\nNombre | Tipo de pertenencia | Asignación de roles permitida | Miembros\nGroup1 | Asignada | Sí | User1, User2\nGroup2 | Asignada | No | User1, User3\nGroup3 | Usuario dinámico | No | User2, User3\n\nCreas una revisión de acceso llamada Access1 que tiene los siguientes ajustes:\n\n- Seleccionar qué revisar: Teams + Grupos\n- Alcance de la revisión: Todos los grupos de Microsoft con usuarios invitados\n- Alcance: Solo usuarios invitados\n- Seleccionar revisores: Los usuarios revisan su propio acceso\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.\n\nNOTA: Cada selección correcta vale un punto.",
+  "opciones": {
+    "A": "User1 puede revisar su pertenencia en Group1 usando Access1.",
+    "B": "User2 puede revisar su pertenencia en Group3 usando Access1.",
+    "C": "User3 puede revisar su pertenencia en Group2 usando Access1."
+  },
+  "respuestaCorrecta": {
+    "A": "No",
+    "B": "No",
+    "C": "No"
+  },
+  "explicacion": "La revisión de acceso está limitada únicamente a usuarios invitados. User1 y User3 son usuarios de tipo miembro, por lo que no pueden participar en la revisión, aunque pertenezcan a grupos con usuarios invitados.\n\nAunque User2 es un usuario invitado, Group3 es un grupo de usuarios dinámicos, y este tipo de grupos no es compatible con revisiones de acceso.\n\nPor lo tanto, ninguna de las afirmaciones es verdadera."
+},
+{
+  "id": 15,
+  "pregunta": "Necesitas sincronizar los usuarios de ADatum. La solución debe cumplir con los requisitos técnicos.\n\n¿Qué deberías hacer?",
+  "opciones": {
+    "A": "Desde el asistente de Microsoft Entra Connect, seleccionar Personalizar opciones de sincronización.",
+    "B": "Desde PowerShell, ejecutar Set-ADSyncScheduler.",
+    "C": "Desde PowerShell, ejecutar Start-ADSyncSyncCycle.",
+    "D": "Desde el asistente de Microsoft Entra Connect, seleccionar Cambiar inicio de sesión de usuario."
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Seleccionar Personalizar opciones de sincronización en el asistente de Microsoft Entra Connect permite configurar los parámetros necesarios para cumplir con los requisitos técnicos de la sincronización de usuarios de ADatum.\n\nEl cmdlet Set-ADSyncScheduler solo modifica la programación de la sincronización.\n\nEl cmdlet Start-ADSyncSyncCycle inicia una sincronización inmediata, pero no permite ajustar opciones técnicas de sincronización.\n\nLa opción Cambiar inicio de sesión de usuario se usa para modificar el método de autenticación, no para configurar la sincronización."
+},
+{
+  "id": 16,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene tres usuarios llamados User1, User2 y User3.\n\nTienes dos roles de Microsoft Entra que tienen la configuración de activación que se muestra en la siguiente tabla.\n\nNombre | Requiere justificación en la activación | Requiere aprobación para activar | Aprobadores\nRole1 | No | Sí | User1\nRole2 | Sí | No | Ninguno\n\nLos roles de Microsoft Entra tienen la configuración de asignación que se muestra en la siguiente tabla.\n\nRol | Permitir asignación elegible permanente | Permitir asignación activa permanente | Requerir justificación en asignación activa\nRole1 | Sí | Sí | Sí\nRole2 | No | Sí | Sí\n\nLos roles de Microsoft Entra tienen los usuarios elegibles que se muestran en la siguiente tabla.\n\nRol | Asignación elegible\nRole1 | User1, User2\nRole2 | User3\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "Si User1 solicita Role1, la solicitud se aprobará automáticamente.",
+    "B": "User1 puede aprobar la solicitud de User3 para Role2.",
+    "C": "User1 debe proporcionar una justificación para aprobar la solicitud de User2 para Role1."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "No",
+    "C": "Sí"
+  },
+  "explicacion": "Para Role1 se requiere aprobación para activar y User1 está configurado como aprobador. Cuando User1 solicita su propio rol, la solicitud se aprueba automáticamente.\n\nRole2 no requiere aprobación para activar y no tiene aprobadores configurados, por lo que User1 no puede aprobar solicitudes para Role2.\n\nPara Role1 se requiere justificación en la asignación activa, por lo que User1 debe proporcionar una justificación al aprobar la solicitud de User2."
+},
+{
+  "id": 17,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene un paquete de acceso llamado Package1 y un usuario llamado User1. Package1 está configurado como se muestra en la siguiente exhibición.\n\nNecesitas asegurarte de que User1 pueda modificar la frecuencia de revisión de Package1. La solución debe usar el principio de privilegio mínimo.\n\n¿Qué rol deberías asignar a User1?",
+  "imagen": "img/pregunta17.png",
+  "opciones": {
+    "A": "Administrador de seguridad",
+    "B": "Administrador de roles con privilegios",
+    "C": "Administrador del proveedor de identidades externas",
+    "D": "Administrador de usuarios"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "El rol Administrador de usuarios tiene permisos suficientes para administrar configuraciones relacionadas con Identity Governance, incluidos los paquetes de acceso y sus revisiones, sin conceder privilegios excesivos.\n\nEl rol Administrador de roles con privilegios y el Administrador de seguridad otorgan más permisos de los necesarios y no cumplen con el principio de privilegio mínimo.\n\nEl rol Administrador del proveedor de identidades externas se enfoca en la administración de proveedores de identidad y no en la configuración de paquetes de acceso.\n\nPor lo tanto, la opción correcta es Administrador de usuarios."
+},
+{
+  "id": 18,
+  "pregunta": "Tienes una suscripción de Azure, una cuenta de Google Cloud Platform (GCP) y una cuenta de Amazon Web Services (AWS).\n\nNecesitas recomendar una solución para evaluar los riesgos asociados con las asignaciones de privilegios en todas las plataformas. La solución debe minimizar el esfuerzo administrativo.\n\n¿Qué deberías incluir en la recomendación?",
+  "opciones": {
+    "A": "Microsoft Sentinel",
+    "B": "Microsoft Entra ID Protection",
+    "C": "Microsoft Defender for Cloud Apps",
+    "D": "Microsoft Entra Permissions Management"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Microsoft Entra Permissions Management permite evaluar y administrar los riesgos asociados con permisos y privilegios en múltiples plataformas en la nube, incluyendo Azure, AWS y GCP, desde una sola solución.\n\nMicrosoft Sentinel se centra en SIEM y respuesta a incidentes.\n\nMicrosoft Entra ID Protection se enfoca en riesgos de identidad, no en permisos entre plataformas.\n\nMicrosoft Defender for Cloud Apps proporciona control y visibilidad de aplicaciones, pero no está diseñado específicamente para evaluar privilegios entre nubes.\n\nPor lo tanto, la opción correcta es Microsoft Entra Permissions Management."
+},
+{
+  "id": 19,
+  "pregunta": "Tienes un inquilino de Azure Active Directory Premium P2.\n\nCreas un espacio de trabajo de Log Analytics.\n\nNecesitas asegurarte de que puedas ver la información de los registros de auditoría de Azure Active Directory (Azure AD) usando Azure Monitor.\n\n¿Qué deberías hacer primero?",
+  "opciones": {
+    "A": "Ejecutar el cmdlet Set-AzureADTenantDetail.",
+    "B": "Crear un libro de trabajo de Azure AD.",
+    "C": "Modificar la configuración de diagnósticos para Azure AD.",
+    "D": "Ejecutar el cmdlet Get-AzureADAuditDirectoryLogs."
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Para que los registros de auditoría de Azure AD estén disponibles en Azure Monitor y se envíen a un espacio de trabajo de Log Analytics, primero es necesario configurar los ajustes de diagnóstico de Azure AD.\n\nCrear libros de trabajo o ejecutar cmdlets no habilita el envío de registros.\n\nPor lo tanto, la primera acción requerida es modificar la configuración de diagnósticos para Azure AD."
+},
+{
+  "id": 20,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Tipo de usuario | Miembro de\nUser1 | Miembro | Group1\nUser2 | Miembro | Group1\nUser3 | Invitado | Group1\n\nUser1 es el propietario de Group1.\n\nCreas una revisión de acceso que tiene los siguientes ajustes:\n\n- Qué revisar: Teams + Grupos\n- Alcance: Todos los usuarios\n- Grupo: Group1\n- Revisores: Los usuarios revisan su propio acceso\n\n¿Qué usuarios pueden realizar revisiones de acceso para User3?",
+  "opciones": {
+    "A": "Solo User1",
+    "B": "Solo User3",
+    "C": "Solo User1 y User2",
+    "D": "User1, User2 y User3"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Aunque la configuración indica que los usuarios revisan su propio acceso, los usuarios invitados no pueden revisar su propio acceso.\n\nUser1 es el propietario del grupo Group1 y, por lo tanto, puede realizar revisiones de acceso para los miembros del grupo, incluido User3.\n\nUser2 no es propietario del grupo y User3 es un usuario invitado, por lo que no pueden realizar la revisión.\n\nPor lo tanto, la respuesta correcta es Solo User1."
+},
+{
+  "id": 21,
+  "pregunta": "Tu red local contiene un dominio de Active Directory Domain Services (AD DS) y una entidad de certificación (CA) llamada CA1.\n\nTienes un inquilino de Microsoft Entra.\n\nNecesitas implementar la autenticación basada en certificados de Microsoft Entra. La solución debe garantizar que los usuarios puedan iniciar sesión usando certificados emitidos por CA1.",
+  "opciones": {
+    "A": "Implementar un Azure Key Vault.",
+    "B": "Agregar CA1 como una entidad de certificación al inquilino de Microsoft Entra.",
+    "C": "Habilitar el registro automático para CA1.",
+    "D": "Implementar Windows Hello for Business."
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Para que Microsoft Entra ID confíe en los certificados emitidos por una entidad de certificación local, es necesario agregar dicha CA como entidad de certificación confiable en el inquilino de Microsoft Entra.\n\nAzure Key Vault no se utiliza para autenticar usuarios con certificados.\n\nEl registro automático solo controla la emisión de certificados, pero no establece confianza con Microsoft Entra.\n\nWindows Hello for Business es un método de autenticación diferente y no cumple con el requisito de usar certificados emitidos por CA1.\n\nPor lo tanto, la opción correcta es agregar CA1 como una entidad de certificación al inquilino de Microsoft Entra."
+},
+{
+  "id": 22,
+  "pregunta": "Tu empresa tiene un inquilino de Microsoft Entra que contiene un usuario llamado User1.\n\nLa empresa tiene dos departamentos llamados marketing y finanzas.\n\nNecesitas conceder permisos a User1 para administrar solo a los usuarios del departamento de marketing. La solución debe garantizar que User1 NO tenga permisos para administrar a los usuarios del departamento de finanzas.\n\n¿Qué deberías crear primero?",
+  "opciones": {
+    "A": "Un grupo de administración",
+    "B": "Una unidad administrativa",
+    "C": "Un grupo de recursos",
+    "D": "Un grupo de Microsoft 365"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Las unidades administrativas en Microsoft Entra permiten delegar permisos administrativos de forma limitada a un subconjunto específico de usuarios, como un departamento.\n\nUn grupo de administración y un grupo de recursos se usan en Azure para administrar recursos, no usuarios.\n\nUn grupo de Microsoft 365 no permite limitar permisos administrativos sobre usuarios.\n\nPor lo tanto, la opción correcta es crear una unidad administrativa."
+},
+{
+  "id": 23,
+  "pregunta": "Tienes tres suscripciones de Azure que están vinculadas a un único inquilino de Microsoft Entra.\n\nNecesitas evaluar y corregir los riesgos asociados con cuentas con altos privilegios. La solución debe minimizar el esfuerzo administrativo.\n\n¿Qué deberías usar?",
+  "opciones": {
+    "A": "Acceso seguro global",
+    "B": "Privileged Identity Management (PIM)",
+    "C": "Microsoft Entra Permissions Management",
+    "D": "Microsoft Entra Verified ID"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Privileged Identity Management (PIM) permite administrar, supervisar y mitigar los riesgos asociados con cuentas con altos privilegios mediante acceso justo a tiempo, aprobaciones y revisiones periódicas, todo desde una única solución centralizada.\n\nGlobal Secure Access se enfoca en el acceso a aplicaciones y redes, no en la administración de privilegios.\n\nMicrosoft Entra Permissions Management se centra en permisos entre múltiples plataformas en la nube, no específicamente en cuentas altamente privilegiadas de Azure.\n\nMicrosoft Entra Verified ID se usa para credenciales verificables y no para la gestión de cuentas con privilegios elevados.\n\nPor lo tanto, la opción correcta es Privileged Identity Management (PIM)."
+},
+{
+  "id": 24,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que usa Microsoft Defender for Cloud Apps.\n\nNecesitas identificar qué usuarios acceden a Facebook desde sus dispositivos y navegadores. La solución debe minimizar el esfuerzo administrativo.\n\n¿Qué deberías hacer primero?",
+  "opciones": {
+    "A": "Crear una directiva de Acceso Condicional.",
+    "B": "Crear una directiva de acceso de Defender for Cloud Apps.",
+    "C": "Crear una directiva de configuración de aplicaciones en Microsoft Intune.",
+    "D": "Desde el portal de Microsoft 365 Defender, marcar Facebook como no aprobado."
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Marcar Facebook como una aplicación no aprobada (unsanctioned) en Microsoft Defender for Cloud Apps permite identificar automáticamente a los usuarios que acceden a dicha aplicación desde sus dispositivos y navegadores, con un esfuerzo administrativo mínimo.\n\nLas directivas de Acceso Condicional y de Intune requieren configuración adicional y no proporcionan visibilidad inmediata del uso de aplicaciones.\n\nCrear una directiva de acceso en Defender for Cloud Apps se realiza después de identificar la aplicación y su uso.\n\nPor lo tanto, el primer paso correcto es marcar Facebook como no aprobado desde el portal de Microsoft 365 Defender."
+},
+{
+  "id": 25,
+  "pregunta": "NOTA: Esta pregunta es parte de una serie de preguntas que presentan el mismo escenario. Cada pregunta de la serie contiene una solución única que podría cumplir los objetivos establecidos. Algunos conjuntos de preguntas pueden tener más de una solución correcta, mientras que otros podrían no tener una solución correcta.\n\nDespués de responder una pregunta en esta sección, NO podrás volver a ella. Como resultado, estas preguntas no aparecerán en la pantalla de revisión.\n\nTienes un inquilino de Microsoft 365.\n\nTienes 100 administradores de TI que están organizados en 10 departamentos.\n\nCreas la revisión de acceso que se muestra en la exhibición. (Haz clic en la pestaña Exhibición.)\n\nDescubres que todas las solicitudes de revisión de acceso son recibidas por Megan Bowen.\n\nNecesitas asegurarte de que el administrador de cada departamento reciba las revisiones de acceso de su respectivo departamento.\n\nSolución: Agregas a cada administrador como revisor de respaldo.\n\n¿Esto cumple el objetivo?",
+  "imagen": "img/pregunta25.png",
+  "opciones": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Agregar a los administradores como revisores de respaldo no garantiza que cada administrador de departamento reciba las revisiones de acceso de su propio departamento.\n\nLos revisores de respaldo solo reciben solicitudes cuando el revisor principal no responde, por lo que las solicitudes seguirán llegando inicialmente a Megan Bowen.\n\nPara cumplir el objetivo, los administradores de cada departamento deben configurarse como revisores principales según el ámbito correspondiente.\n\nPor lo tanto, la solución propuesta no cumple el objetivo."
+},
+{
+  "id": 26,
+  "pregunta": "Necesitas implementar los cambios planificados para Package1.\n\n¿Qué usuarios pueden crear y administrar la revisión de acceso?",
+  "opciones": {
+    "A": "Solo User3",
+    "B": "Solo User4",
+    "C": "Solo User5",
+    "D": "User3 y User4",
+    "E": "User3 y User5",
+    "F": "User4 y User5"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Esta pregunta puede ser parte de algun cuestionario de caso de uso que este refiriendose a un acces package"
+},
+{
+  "id": 27,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene los objetos que se muestran en la siguiente tabla.\n\nNombre | Tipo\nUser1 | Usuario: Miembro\nGuest1 | Usuario: Invitado\nIdentity1 | Identidad administrada\n\n¿Qué objetos puedes agregar como elegibles en Microsoft Entra Privileged Identity Management (PIM) para un rol de Microsoft Entra?",
+  "opciones": {
+    "A": "User1, Guest1 e Identity1",
+    "B": "Solo User1 y Guest1",
+    "C": "Solo User1",
+    "D": "Solo User1 e Identity1"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "En Microsoft Entra Privileged Identity Management, los roles de Microsoft Entra pueden asignarse de forma elegible a usuarios miembros y usuarios invitados.\n\nLas identidades administradas no son compatibles con asignaciones de roles de Microsoft Entra mediante PIM.\n\nPor lo tanto, los únicos objetos que se pueden agregar como elegibles son User1 y Guest1."
+},
+{
+  "id": 28,
+  "pregunta": "Tienes una suscripción de Azure.\n\nNecesitas usar Microsoft Entra Permissions Management para supervisar automáticamente los permisos y crear e implementar roles con tamaño adecuado. La solución debe seguir el principio de privilegio mínimo.\n\n¿Qué rol deberías asignar al principal de servicio de Permissions Management?",
+  "opciones": {
+    "A": "Administrador de acceso de usuarios",
+    "B": "Colaborador",
+    "C": "Lector",
+    "D": "Propietario"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "El rol Administrador de acceso de usuarios permite administrar asignaciones de roles y permisos en Azure, lo cual es necesario para que Microsoft Entra Permissions Management pueda analizar, crear y ajustar roles siguiendo el principio de privilegio mínimo.\n\nEl rol Lector no permite realizar cambios.\n\nEl rol Colaborador no puede administrar asignaciones de acceso.\n\nEl rol Propietario concede más privilegios de los necesarios.\n\nPor lo tanto, la opción correcta es Administrador de acceso de usuarios."
+},
+{
+  "id": 29,
+  "pregunta": "Tienes una suscripción de Azure que contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Rol\nAdmin1 | Administrador de cuenta\nAdmin2 | Administrador de servicio\nAdmin3 | Administrador de SharePoint\n\nNecesitas implementar Microsoft Entra Privileged Identity Management (PIM).\n\n¿Qué usuarios pueden usar PIM para activar los permisos de su rol?",
+  "opciones": {
+    "A": "Solo Admin1",
+    "B": "Solo Admin2",
+    "C": "Solo Admin3",
+    "D": "Solo Admin1 y Admin2",
+    "E": "Solo Admin2 y Admin3",
+    "F": "Admin1, Admin2 y Admin3"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Microsoft Entra Privileged Identity Management (PIM) admite la activación de roles administrativos de Microsoft Entra, como el rol Administrador de SharePoint.\n\nLos roles Administrador de cuenta y Administrador de servicio son roles clásicos de Azure y no se administran mediante PIM.\n\nPor lo tanto, solo Admin3 puede usar PIM para activar los permisos de su rol."
+},
+{
+  "id": 30,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene dos conjuntos de atributos llamados Set1 y Set2. La suscripción contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Rol\nUser1 | Administrador global\nUser2 | Administrador global\nUser3 | Administrador de asignación de atributos\n\nTienes los atributos de seguridad personalizados que se muestran en la siguiente tabla.\n\nNombre | Conjunto de atributos\nSecure1 | Set1\nSecure2 | Set1\nSecure3 | Set2\n\nAsignas a User2 el rol de Administrador de definición de atributos para Set1.\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 puede modificar la configuración de Secure1.",
+    "B": "User2 puede ver el valor de Secure2 para todos los usuarios.",
+    "C": "User3 puede ver el valor de Secure3 para todos los usuarios."
+  },
+  "respuestaCorrecta": {
+    "A": "No",
+    "B": "No",
+    "C": "Sí"
+  },
+  "explicacion": "Los administradores globales no pueden modificar ni ver atributos de seguridad personalizados a menos que tengan un rol específico asignado para el conjunto de atributos.\n\nUser2 tiene el rol de Administrador de definición de atributos para Set1, lo que le permite administrar las definiciones de los atributos, pero no ver los valores de esos atributos asignados a los usuarios.\n\nUser3 tiene el rol de Administrador de asignación de atributos, lo que le permite ver y asignar valores de atributos dentro del conjunto correspondiente, por lo que puede ver el valor de Secure3, que pertenece a Set2."
+},
+{
+  "id": 31,
+  "pregunta": "Tu empresa tiene un inquilino de Microsoft Entra que contiene un usuario llamado User1.\n\nLa empresa tiene dos departamentos llamados marketing y finance.\n\nNecesitas conceder permisos a User1 para administrar solo los usuarios del departamento de marketing.\n\n¿Qué deberías crear primero?",
+  "opciones": {
+    "A": "un grupo de Microsoft 365",
+    "B": "una unidad administrativa",
+    "C": "un grupo de administración",
+    "D": "un grupo de recursos"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Las unidades administrativas en Microsoft Entra permiten delegar permisos administrativos sobre un subconjunto de usuarios, como un departamento específico.\n\nAl crear una unidad administrativa para marketing, puedes asignar permisos a User1 solo sobre los usuarios de ese departamento, sin otorgarle acceso a los usuarios de finance.\n\nLos grupos de Microsoft 365 y los grupos de recursos no permiten limitar el alcance administrativo de esta manera, y los grupos de administración se usan para administrar suscripciones de Azure, no usuarios."
+},
+{
+  "id": 32,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene dos grupos llamados Group1 y Group2 y los usuarios que se muestran en la siguiente tabla.\n\nGroup2 es miembro de Group1.\n\nConfiguras una revisión de acceso que tiene las siguientes opciones:\n\n- Nombre: Review1\n- Seleccionar qué revisar: Teams + Grupos\n- Alcance de la revisión: Seleccionar Teams + grupos\n- Grupo: Group1\n- Alcance: Solo usuarios invitados\n- Seleccionar revisores: Propietarios del grupo\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User3 puede realizar una revisión de acceso de User1.",
+    "B": "User3 puede realizar una revisión de acceso de User4.",
+    "C": "User3 puede realizar una revisión de acceso de User5."
+  },
+  "respuestaCorrecta": {
+    "A": "No",
+    "B": "No",
+    "C": "Sí"
+  },
+  "explicacion": "La revisión de acceso está configurada para revisar únicamente usuarios invitados en Group1.\n\nUser1 es un usuario miembro, por lo que no entra en el alcance de la revisión.\n\nUser4 es miembro de Group2 y, aunque Group2 es miembro de Group1, User4 no es un usuario invitado directo en Group1.\n\nUser5 es un usuario invitado y pertenece a Group2, que es miembro de Group1, por lo que sí entra en el alcance de la revisión.\n\nUser3 es propietario del grupo, por lo que puede realizar revisiones de acceso sobre los usuarios que estén dentro del alcance configurado."
+},
+{
+  "id": 33,
+  "pregunta": "Tienes un inquilino de Microsoft Entra llamado contoso.com que contiene un grupo llamado All Company y tiene la siguiente configuración de Identity Governance:\n\n- Bloquear a usuarios externos para iniciar sesión en este directorio: Sí\n- Eliminar usuario externo: Sí\n- Número de días antes de eliminar al usuario externo de este directorio: 30\n\nEl 1 de marzo de 2022, creas un paquete de acceso llamado Package1 que tiene la siguiente configuración:\n\nRoles del recurso\n1. Nombre: All Company\n2. Tipo: Grupo y Equipo\n3. Rol: Miembro\n\nCiclo de vida\n1. La asignación del paquete de acceso expira: En una fecha\n2. Fecha de expiración de la asignación: 1 de abril de 2022\n\nEl 1 de marzo de 2022, asignas Package1 a los usuarios invitados que se muestran en la siguiente tabla:\n\nGuest1 – guest1@outlook.com\nGuest2 – guest2@outlook.com\n\nEl 2 de marzo de 2022, asignas el rol Reports reader a Guest1.\n\nEl 1 de abril de 2022, invitas a un usuario invitado llamado Guest3 a contoso.com.\n\nEl 4 de abril de 2022, agregas Guest3 al grupo All Company.\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "El 5 de mayo de 2022, la cuenta de Guest1 está en contoso.com.",
+    "B": "El 5 de mayo de 2022, la cuenta de Guest2 está en contoso.com.",
+    "C": "El 5 de mayo de 2022, la cuenta de Guest3 está en contoso.com."
+  },
+  "respuestaCorrecta": {
+    "A": "No",
+    "B": "No",
+    "C": "Sí"
+  },
+  "explicacion": "Guest1 y Guest2 fueron asignados al paquete de acceso Package1, cuya asignación expiró el 1 de abril de 2022. Dado que la configuración de Identity Governance indica que los usuarios externos deben eliminarse automáticamente después de 30 días cuando el acceso ya no es necesario, ambas cuentas se eliminan antes del 5 de mayo de 2022.\n\nLa asignación adicional del rol Reports reader a Guest1 no evita la eliminación automática del usuario invitado una vez que expira el paquete de acceso.\n\nGuest3 fue invitado el 1 de abril de 2022 y agregado al grupo All Company el 4 de abril de 2022, por lo que todavía se encuentra dentro del período de 30 días antes de la eliminación automática. Por ello, su cuenta aún existe el 5 de mayo de 2022."
+},
+{
+  "id": 34,
+  "pregunta": "Tu red contiene un dominio de Active Directory local que se sincroniza con un inquilino de Microsoft Entra.\n\nEl inquilino contiene los grupos que se muestran en la siguiente tabla.\n\nNombre | Origen | Miembro de\nGroup1 | Nube | Group3\nGroup2 | Dominio de Active Directory | Ninguno\nGroup3 | Nube | Ninguno\n\nEl inquilino contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Sincronizado con directorio | Miembro de\nUser1 | No | Group1\nUser2 | No | Group2\nUser3 | Sí | Group3\n\nCreas una revisión de acceso con la siguiente configuración:\n\nTipo de revisión: Teams + Grupos\nAlcance de la revisión: Todos los usuarios\nGrupo: Group2, Group3\nRevisores: Los usuarios revisan su propio acceso\nSi los revisores no responden: Quitar acceso\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 será eliminado automáticamente de Group1 si el usuario no responde a la solicitud de revisión.",
+    "B": "User2 será eliminado automáticamente de Group3 si el usuario no responde a la solicitud de revisión.",
+    "C": "User3 será eliminado automáticamente de Group2 si el usuario no responde a la solicitud de revisión."
+  },
+  "respuestaCorrecta": {
+    "A": "No",
+    "B": "Sí",
+    "C": "No"
+  },
+  "explicacion": "La revisión de acceso solo se aplica a los grupos seleccionados en la configuración, que son Group2 y Group3.\n\nUser1 pertenece a Group1, el cual no está incluido en el alcance de la revisión, por lo que no será eliminado automáticamente aunque no responda.\n\nUser2 pertenece a Group2, que sí está incluido en la revisión. Como la opción indica que si los revisores no responden se debe quitar el acceso, User2 será eliminado automáticamente de Group3 cuando aplique el proceso de revisión.\n\nUser3 pertenece a Group3, pero no es miembro de Group2, por lo que no se le quitará acceso a Group2 si no responde."
+},
+{
+  "id": 35,
+  "pregunta": "Necesitas realizar el seguimiento de las asignaciones de acceso a aplicaciones usando Identity Governance. La solución debe cumplir con los requisitos de delegación.\n\n¿Qué debes hacer primero?",
+  "opciones": {
+    "A": "Modificar la configuración de consentimiento del usuario para las aplicaciones empresariales.",
+    "B": "Crear un catálogo.",
+    "C": "Crear un programa.",
+    "D": "Modificar la configuración de solicitudes de consentimiento de administrador para las aplicaciones empresariales."
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "En Identity Governance, primero se debe crear un programa para organizar y delegar la administración de recursos y accesos.\n\nLos programas permiten definir propietarios y administrar catálogos y paquetes de acceso de forma delegada.\n\nLos catálogos y configuraciones de consentimiento se crean o ajustan después de que existe un programa que los gestione."
+},
+{
+  "id": 36,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que tiene una licencia de Microsoft Entra ID P1.\n\nNecesitas revisar los registros de inicio de sesión de Microsoft Entra ID para investigar inicios de sesión que ocurrieron en el pasado.\n\n¿Durante cuánto tiempo Microsoft Entra ID almacena los eventos en los registros de inicio de sesión?",
+  "opciones": {
+    "A": "14 días",
+    "B": "30 días",
+    "C": "90 días",
+    "D": "365 días"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Con una licencia de Microsoft Entra ID P1, los registros de inicio de sesión se conservan durante 30 días.\n\nLos periodos más largos de retención (como 90 días o más) requieren exportar los registros a Log Analytics o contar con configuraciones adicionales de monitoreo."
+},
+{
+  "id": 37,
+  "pregunta": "Nota: Esta pregunta es parte de una serie de preguntas que presentan el mismo escenario. Cada pregunta de la serie contiene una solución única que podría cumplir los objetivos establecidos. Algunos conjuntos de preguntas pueden tener más de una solución correcta, mientras que otros podrían no tener una solución correcta.\n\nDespués de responder una pregunta en esta sección, NO podrás volver a ella. Como resultado, estas preguntas no aparecerán en la pantalla de revisión.\n\nUsas Azure Monitor para analizar los registros de actividad de Microsoft Entra ID.\n\nRecibes más de 100 alertas por correo electrónico cada día por intentos fallidos de inicio de sesión de usuarios de Microsoft Entra ID.\n\nNecesitas asegurarte de que un nuevo administrador de seguridad reciba las alertas en lugar de ti.\n\nSolución: Desde Microsoft Entra ID, modificas la configuración de diagnóstico.\n\n¿Esto cumple el objetivo?",
+  "opciones": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Modificar la configuración de diagnóstico en Microsoft Entra ID solo controla qué registros se envían a Azure Monitor o a otros destinos, pero no gestiona quién recibe las alertas por correo electrónico.\n\nLas notificaciones por correo electrónico se configuran mediante los grupos de acción (Action Groups) en Azure Monitor, que son los responsables de definir los destinatarios de las alertas.\n\nPor lo tanto, cambiar la configuración de diagnóstico no cumple con el objetivo de redirigir las alertas al nuevo administrador de seguridad."
+},
+{
+  "id": 34,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Rol\nUser1 | Ninguno\nUser2 | Administrador de autenticación con privilegios\nUser3 | Administrador global\n\nEn Microsoft Entra Privileged Identity Management (PIM), configuras el rol de Administrador global con los siguientes ajustes:\n\n- Duración máxima de activación (horas): 1\n- Requerir justificación al activar: Sí\n- Requerir información de ticket al activar: No\n- Al activar, requerir Azure MFA: Sí\n- Requerir aprobación para activar: No\n- Aprobadores: Ninguno\n\nAsignación:\n\n- Permitir asignación elegible permanente: Sí\n- Permitir asignación activa permanente: Sí\n- Requerir Azure MFA en asignación activa: No\n- Requerir justificación en asignación activa: Sí\n\nUser1 es elegible para el rol de Administrador global.\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 requiere Azure Multi-Factor Authentication (MFA) para activar el rol de Administrador global.",
+    "B": "User2 debe aprobar todas las solicitudes de activación para el rol de Administrador global.",
+    "C": "User2 y User3 pueden editar la asignación del rol de Administrador global."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "No",
+    "C": "No"
+  },
+  "explicacion": "La configuración del rol en PIM indica que al momento de la activación se requiere Azure MFA, por lo que User1 debe completar MFA para activar el rol.\n\nNo se requiere aprobación para activar el rol y no hay aprobadores configurados, por lo que User2 no necesita aprobar ninguna solicitud.\n\nSolo los administradores con los permisos adecuados, como el Administrador global, pueden modificar asignaciones del rol. User2 es Administrador de autenticación con privilegios y no tiene permisos para editar asignaciones del rol de Administrador global, por lo que ni User2 ni User3 pueden hacerlo en este escenario."
+},
+{
+  "id": 35,
+  "pregunta": "Tienes una suscripción de Microsoft 365.\n\nNecesitas crear una directiva de Acceso Condicional que use un perfil de seguridad de Global Secure Access. La solución debe garantizar que los usuarios no puedan acceder a sitios web que incluyan la palabra gambling en la URL.\n\n¿Qué deberías hacer primero?",
+  "opciones": {
+    "A": "Crear una directiva de filtrado de contenido web.",
+    "B": "Crear una ubicación con nombre.",
+    "C": "Configurar los ajustes de Acceso Adaptativo.",
+    "D": "Crear un grupo de seguridad de red (NSG)."
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Para bloquear el acceso a sitios web que contengan palabras específicas en la URL mediante Global Secure Access, primero se debe crear una directiva de filtrado de contenido web. Esta directiva permite definir categorías o patrones de URL que serán bloqueados y luego puede integrarse en una directiva de Acceso Condicional.\n\nLas ubicaciones con nombre se utilizan para definir ubicaciones de red confiables o de riesgo, no para filtrar contenido web.\n\nLos ajustes de Acceso Adaptativo se enfocan en evaluar señales de riesgo y contexto del usuario, no en bloquear URLs específicas.\n\nLos grupos de seguridad de red (NSG) controlan tráfico en redes de Azure, no el acceso web de usuarios mediante Acceso Condicional."
+},
+{
+  "id": 36,
+  "imagen": "pregunta36.png",
+  "pregunta": "Tienes un inquilino de Azure Active Directory (Azure AD) que contiene el siguiente grupo:\n\n- Nombre: Group1\n- Miembros: User1, User2\n- Propietario: User3\n\nEl 15 de enero de 2021, creas una revisión de acceso como se muestra en el anexo.\n\nLos usuarios responden la pregunta Review1 como se muestra en la siguiente tabla:\n\nUser1 – 17 de enero de 2021 – Sí\nUser2 – 20 de enero de 2021 – No\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "El 5 de febrero de 2021, User1 puede responder la pregunta Review1 nuevamente.",
+    "B": "El 25 de enero de 2021, User2 puede responder la pregunta Review1 nuevamente.",
+    "C": "El 22 de enero de 2021, User3 puede responder la pregunta Review1."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "Sí",
+    "C": "No"
+  },
+  "explicacion": "La revisión de acceso tiene una duración de 14 días y se repite mensualmente, con fecha de finalización el 15 de febrero de 2021.\n\nMientras la revisión esté activa, los usuarios pueden volver a responder la solicitud.\n\nUser1 aún se encuentra dentro del período activo el 5 de febrero de 2021, por lo que puede responder nuevamente.\n\nUser2 también se encuentra dentro del período activo el 25 de enero de 2021, por lo que puede responder nuevamente.\n\nUser3 es propietario del grupo, pero la revisión está configurada para que los miembros revisen su propio acceso (Members self), por lo que User3 no puede responder la revisión."
+},
+{
+  "id": 37,
+  "pregunta": "NOTA: Esta pregunta es parte de una serie de preguntas que presentan el mismo escenario. Cada pregunta de la serie contiene una solución única que podría cumplir los objetivos establecidos. Algunos conjuntos de preguntas pueden tener más de una solución correcta, mientras que otros podrían no tener una solución correcta.\n\nDespués de responder una pregunta en esta sección, NO podrás volver a ella. Como resultado, estas preguntas no aparecerán en la pantalla de revisión.\n\nTienes un inquilino de Microsoft 365.\n\nTienes 100 administradores de TI que están organizados en 10 departamentos.\n\nCreas la revisión de acceso que se muestra en la exhibición. (Haz clic en la pestaña Exhibición.)\n\nDescubres que todas las solicitudes de revisión de acceso son recibidas por Megan Bowen.\n\nNecesitas asegurarte de que el administrador de cada departamento reciba las revisiones de acceso de su respectivo departamento.\n\nSolución: Configuras los revisores como Miembro (self).\n\n¿Esto cumple el objetivo?",
+  "imagen": "img/pregunta37.png",
+  "opciones": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Configurar los revisores como Miembro (self) hace que cada usuario revise su propio acceso.\n\nEsto no permite que los administradores de cada departamento revisen el acceso de los usuarios de su departamento correspondiente.\n\nComo resultado, no se cumple el objetivo de distribuir las revisiones de acceso por departamento.\n\nPor lo tanto, la solución propuesta no cumple el objetivo."
+},
+{
+  "id": 38,
+  "pregunta": "Tienes una suscripción de Azure que usa Microsoft Entra Privileged Identity Management (PIM).\n\nNecesitas identificar a los usuarios que son elegibles para el rol de Administrador de aplicaciones en la nube.\n\n¿Qué panel dentro de la configuración de Privileged Identity Management debes usar?",
+  "opciones": {
+    "A": "Recursos de Azure",
+    "B": "Grupos de acceso privilegiado",
+    "C": "Revisar acceso",
+    "D": "Roles de Microsoft Entra"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "En Microsoft Entra Privileged Identity Management (PIM), los roles de directorio se administran desde el panel de Roles de Microsoft Entra.\n\nAhí se puede ver qué usuarios tienen asignaciones activas o elegibles para roles como Administrador de aplicaciones en la nube.\n\nLas opciones de recursos de Azure se usan para roles de Azure RBAC, no para roles de Microsoft Entra.\n\nPor lo tanto, la opción correcta es Roles de Microsoft Entra."
+},
+{
+  "id": 39,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene las identidades que se muestran en la siguiente tabla.\n\nNombre | Tipo | Miembro de\nUser1 | Usuario | Group1\nManaged2 | Identidad administrada | Group1\nUser3 | Usuario | Group2\nUser4 | Usuario | Ninguno\n\nGroup1 tiene las siguientes configuraciones:\n\n- Propietarios: User1, User4\n- Miembros: User1, Managed2, Group2\n\nCreas una revisión de acceso que tiene las siguientes opciones:\n\n- Nombre: Review1\n- Alcance de la revisión: Seleccionar Teams + Grupos\n- Grupo: Group1\n- Alcance: Todos los usuarios\n- Seleccionar revisores: Propietarios del grupo\n\nLa configuración de revisores de respaldo NO está configurada.\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 puede realizar una revisión de acceso para User1.",
+    "B": "User1 puede realizar una revisión de acceso para Managed2.",
+    "C": "User1 puede realizar una revisión de acceso para User3."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "Sí",
+    "C": "Sí"
+  },
+  "explicacion": "La revisión de acceso está configurada para el grupo Group1 y utiliza como revisores a los propietarios del grupo.\n\nUser1 es propietario de Group1, por lo que puede realizar revisiones de acceso.\n\nUser1 es miembro directo de Group1, por lo que entra dentro del alcance de la revisión.\n\nManaged2 también es miembro directo de Group1, por lo que puede ser revisado.\n\nGroup2 es miembro de Group1 y User3 es miembro de Group2, por lo que User3 entra en el alcance de la revisión por pertenencia anidada.\n\nAl no haber revisores de respaldo configurados, solo los propietarios del grupo actúan como revisores, y User1 es uno de ellos."
+},
+{
+  "id": 40,
+  "pregunta": "Tienes un inquilino de Azure AD.\n\nPlaneas implementar Azure AD Privileged Identity Management (PIM).\n\n¿Qué roles puedes administrar mediante PIM?",
+  "opciones": {
+    "A": "Solo Administrador global",
+    "B": "Solo Administrador global y Administrador de seguridad",
+    "C": "Solo Administrador global, Administrador de seguridad y Colaborador de seguridad",
+    "D": "Solo Administrador de cuentas, Administrador global, Administrador de seguridad y Colaborador de seguridad"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Azure AD Privileged Identity Management (PIM) se utiliza para administrar roles privilegiados de Azure AD.\n\nEntre los roles que se pueden administrar con PIM se incluyen el Administrador global y el Administrador de seguridad.\n\nLos roles como Colaborador de seguridad o Administrador de cuentas no forman parte de los roles de Azure AD administrados directamente por PIM en este contexto.\n\nPor lo tanto, la opción correcta es que PIM permite administrar el Administrador global y el Administrador de seguridad."
+},
+{
+  "id": 41,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene tres usuarios llamados User1, User2 y User3.\n\nCreas un grupo llamado Group1. Agregas a User2 y User3 a Group1.\n\nConfiguras un rol en Microsoft Entra Privileged Identity Management (PIM) como se muestra en la exhibición del Administrador de aplicaciones. (Haz clic en la pestaña Administrador de aplicaciones.)\n\nGroup1 está configurado como el aprobador para el rol de Administrador de aplicaciones.\n\nConfiguras a User2 como elegible para el rol de Administrador de aplicaciones.\n\nPara User1, agregas una asignación al rol de Administrador de aplicaciones como se muestra en la exhibición de Asignación. (Haz clic en la pestaña Asignación.)\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "imagen": "img/pregunta41.png",
+  "opciones": {
+    "A": "User1 es asignado al rol de Administrador de aplicaciones automáticamente.",
+    "B": "Cuando User2 solicita ser asignado al rol de Administrador de aplicaciones, solo User3 puede aprobar la solicitud.",
+    "C": "Si una solicitud de User1 para ser asignado al rol de Administrador de aplicaciones es aprobada el 31 de enero de 2024 a las 23:00, User1 puede usar el rol hasta el 1 de febrero de 2024 a las 04:00."
+  },
+  "respuestaCorrecta": {
+    "A": "No",
+    "B": "No",
+    "C": "Sí"
+  },
+  "explicacion": "User1 no es asignado automáticamente al rol de Administrador de aplicaciones porque en PIM las asignaciones requieren activación o aprobación según la configuración establecida.\n\nGroup1 está configurado como aprobador del rol, y tanto User2 como User3 son miembros de Group1, por lo que no es correcto que solo User3 pueda aprobar la solicitud; ambos pueden hacerlo.\n\nSegún la configuración mostrada en la exhibición, el tiempo máximo de activación permite que si la aprobación ocurre el 31 de enero de 2024 a las 23:00, el rol permanezca activo hasta el 1 de febrero de 2024 a las 04:00, cumpliendo el periodo configurado."
+},
+{
+  "id": 42,
+  "pregunta": "Necesitas configurar la detección de ataques de múltiples etapas para cumplir con los requisitos de monitoreo.\n\n¿Qué debes hacer?",
+  "opciones": {
+    "A": "Personalizar la lógica de las reglas de Microsoft Sentinel.",
+    "B": "Crear un libro de trabajo.",
+    "C": "Agregar conectores de datos de Microsoft Sentinel.",
+    "D": "Agregar un playbook de Microsoft Sentinel."
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Las detecciones de ataques de múltiples etapas en Microsoft Sentinel se logran mediante reglas de análisis que correlacionan varios eventos a lo largo del tiempo.\n\nPara cumplir con los requisitos de monitoreo, es necesario personalizar la lógica de las reglas de Microsoft Sentinel para identificar patrones complejos que representen ataques en varias fases.\n\nLos libros de trabajo solo visualizan datos, los conectores únicamente ingieren información y los playbooks automatizan respuestas, pero no crean detecciones por sí mismos."
+},
+{
+  "id": 43,
+  "pregunta": "NOTA: Esta pregunta es parte de una serie de preguntas que presentan el mismo escenario. Cada pregunta de la serie contiene una solución única que podría cumplir los objetivos establecidos. Algunos conjuntos de preguntas pueden tener más de una solución correcta, mientras que otros podrían no tener una solución correcta.\n\nDespués de responder una pregunta en esta sección, NO podrás volver a ella. Como resultado, estas preguntas no aparecerán en la pantalla de revisión.\n\nUsas Azure Monitor para analizar los registros de actividad de Microsoft Entra ID.\n\nRecibes más de 100 alertas por correo electrónico cada día por intentos fallidos de inicio de sesión de usuarios de Microsoft Entra ID.\n\nNecesitas asegurarte de que un nuevo administrador de seguridad reciba las alertas en lugar de ti.\n\nSolución: Desde Microsoft Entra ID, creas una asignación para el rol de administrador de Insights.\n\n¿Esto cumple el objetivo?",
+  "opciones": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Asignar el rol de administrador de Insights en Microsoft Entra ID no controla quién recibe las alertas generadas desde Azure Monitor.\n\nLas alertas por correo electrónico se configuran en las reglas de alertas de Azure Monitor y en los grupos de acción asociados, no mediante roles de Entra ID.\n\nPara que el nuevo administrador de seguridad reciba las alertas, se deben modificar los grupos de acción o las configuraciones de notificación en Azure Monitor.\n\nPor lo tanto, la solución propuesta no cumple el objetivo."
+},
+{
+  "id": 44,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que usa licencias Microsoft Entra ID Premium.\n\nPlaneas configurar términos de uso (ToU) para el inquilino.\n\nNecesitas cargar el documento de términos de uso.\n\n¿Qué formato debes usar para el documento?",
+  "opciones": {
+    "A": "HTML",
+    "B": "RTF",
+    "C": "PDF",
+    "D": "DOCX"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Microsoft Entra permite cargar documentos de Términos de uso en formato PDF.\n\nEste es el formato compatible recomendado para garantizar que el contenido se muestre correctamente a los usuarios durante el proceso de inicio de sesión o acceso.\n\nLos formatos HTML, RTF y DOCX no son compatibles para cargar directamente como documentos de Términos de uso."
+},
+{
+  "id": 45,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Miembro de\nAdmin1 | Group1\nAdmin2 | Group2\nAdmin3 | Group1, Group2\n\nAgregas la siguiente asignación para el rol de Administrador de usuarios:\n\n- Tipo de ámbito: Directorio\n- Miembros seleccionados: Group1\n- Tipo de asignación: Activa\n- La asignación comienza: 15 de agosto de 2022\n- La asignación termina: 15 de diciembre de 2022\n\nAgregas la siguiente asignación para el rol de Administrador de Exchange:\n\n- Tipo de ámbito: Directorio\n- Miembros seleccionados: Group2\n- Tipo de asignación: Elegible\n- La asignación comienza: 15 de octubre de 2022\n- La asignación termina: 15 de enero de 2023\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "El 15 de noviembre de 2022, Admin1 puede restablecer la contraseña de Admin2.",
+    "B": "El 15 de octubre de 2022, Admin2 inicia sesión y puede administrar Exchange Online.",
+    "C": "El 1 de septiembre de 2022, Admin3 puede restablecer la contraseña de Admin1."
+  },
+  "respuestaCorrecta": {
+    "A": "Sí",
+    "B": "No",
+    "C": "Sí"
+  },
+  "explicacion": "Admin1 pertenece a Group1, que tiene una asignación activa del rol Administrador de usuarios entre agosto y diciembre de 2022, lo que le permite restablecer contraseñas de otros usuarios, incluyendo Admin2 en noviembre de 2022.\n\nAdmin2 pertenece a Group2, que tiene el rol de Administrador de Exchange configurado como elegible a partir del 15 de octubre de 2022. Al ser una asignación elegible, Admin2 no puede administrar Exchange automáticamente sin activar el rol, por lo que no puede hacerlo solo con iniciar sesión.\n\nAdmin3 pertenece a Group1, que tiene una asignación activa del rol Administrador de usuarios desde el 15 de agosto de 2022, por lo que el 1 de septiembre de 2022 sí puede restablecer la contraseña de Admin1."
+},
+{
+  "id": 46,
+  "pregunta": "Tienes un inquilino de Microsoft 365.\n\nEn Microsoft Entra ID, configuras los términos de uso.\n\nNecesitas asegurarte de que solo los usuarios que acepten los términos de uso puedan acceder a los recursos del inquilino. A los demás usuarios se les debe denegar el acceso.\n\n¿Qué debes configurar?",
+  "opciones": {
+    "A": "Términos y condiciones en Microsoft Intune",
+    "B": "Una directiva de acceso en Microsoft Defender for Cloud Apps",
+    "C": "Una directiva de acceso condicional en Microsoft Entra ID",
+    "D": "Una directiva de cumplimiento en Microsoft Intune"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Los términos de uso en Microsoft Entra ID se aplican mediante directivas de Acceso Condicional.\n\nAl configurar una directiva de acceso condicional que requiera la aceptación de los términos de uso, se garantiza que solo los usuarios que los acepten puedan acceder a los recursos del inquilino.\n\nLas opciones de Intune y Defender for Cloud Apps no controlan directamente el acceso basado en la aceptación de términos de uso dentro de Microsoft Entra ID."
+},
+{
+  "id": 47,
+  "pregunta": "Tienes cuentas para las siguientes plataformas en la nube:\n\n- Azure\n- Alibaba Cloud\n- Amazon Web Services (AWS)\n- Google Cloud Platform (GCP)\n\nConfiguras una suscripción de Azure para usar Microsoft Entra Permissions Management para administrar permisos solo en Azure.\n\n¿Qué plataformas en la nube adicionales se pueden administrar mediante Permissions Management?",
+  "opciones": {
+    "A": "Solo AWS",
+    "B": "Solo Alibaba Cloud y AWS",
+    "C": "Solo Alibaba Cloud y GCP",
+    "D": "Solo AWS y GCP",
+    "E": "Alibaba Cloud, AWS y GCP"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Microsoft Entra Permissions Management es una solución de administración de permisos en múltiples nubes (CIEM) que admite Azure, Amazon Web Services (AWS) y Google Cloud Platform (GCP).\n\nNo admite Alibaba Cloud.\n\nPor lo tanto, además de Azure, las plataformas adicionales que se pueden administrar son AWS y GCP."
+},
+{
+  "id": 48,
+  "pregunta": "Tienes un inquilino de Microsoft Entra.\n\nNecesitas configurar la evaluación de acceso continuo para los inicios de sesión de aplicaciones y asignar la configuración a los usuarios que tienen asignado el rol de Administrador de aplicaciones.\n\n¿Qué debes configurar?",
+  "opciones": {
+    "A": "una directiva de riesgo de inicio de sesión",
+    "B": "una revisión de acceso",
+    "C": "una directiva de Acceso Condicional",
+    "D": "la configuración de consentimiento de administrador"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "La evaluación de acceso continuo (Continuous Access Evaluation - CAE) se configura y se aplica mediante directivas de Acceso Condicional en Microsoft Entra ID.\n\nLas directivas de Acceso Condicional permiten aplicar controles en tiempo real para los inicios de sesión de aplicaciones y asignarlos a usuarios o roles específicos, como el rol de Administrador de aplicaciones.\n\nLas revisiones de acceso, las directivas de riesgo y la configuración de consentimiento no permiten habilitar ni controlar la evaluación de acceso continuo."
+},
+{
+  "id": 49,
+  "pregunta": "Tienes una suscripción de Azure que contiene un usuario llamado User1. La suscripción está incorporada a Microsoft Entra Permissions Management.\n\nNecesitas proporcionar a User1 acceso a Permissions Management. La solución debe cumplir los siguientes requisitos:\n\n- Seguir el principio de privilegio mínimo.\n- Minimizar el esfuerzo administrativo.\n\n¿Qué debes hacer primero?",
+  "opciones": {
+    "A": "Desde la subpestaña Plantilla de rol/directiva de Permissions Management, crear una plantilla.",
+    "B": "Desde el centro de administración de Microsoft Entra, crear un grupo de seguridad.",
+    "C": "Desde la subpestaña Mis solicitudes de Permissions Management, crear una nueva solicitud.",
+    "D": "Desde el centro de administración de Microsoft Entra, asignar un rol a User1."
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Para cumplir con el principio de privilegio mínimo y minimizar el esfuerzo administrativo, se recomienda administrar el acceso a Microsoft Entra Permissions Management mediante grupos de seguridad.\n\nCrear un grupo de seguridad permite asignar permisos una sola vez al grupo y luego agregar o quitar usuarios según sea necesario, lo que reduce la carga administrativa.\n\nAsignar roles directamente a usuarios individuales aumenta el esfuerzo de administración y no sigue las mejores prácticas de control de acceso basado en grupos.\n\nLas plantillas y las solicitudes se usan después de que el acceso básico al sistema ya está configurado."
+},
+{
+  "id": 50,
+  "pregunta": "Tienes una suscripción de Azure que contiene una aplicación registrada llamada App1.\n\nNecesitas revisar la actividad de inicio de sesión de App1. La solución debe cumplir los siguientes requisitos:\n\n- Identificar la cantidad de inicios de sesión fallidos.\n- Identificar la tasa de éxito de los inicios de sesión.\n- Minimizar el esfuerzo administrativo.\n\n¿Qué debes usar?",
+  "opciones": {
+    "A": "Registros de inicio de sesión",
+    "B": "Revisiones de acceso",
+    "C": "Registros de auditoría",
+    "D": "Uso e información (Usage & insights)"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "La sección Uso e información (Usage & insights) en Microsoft Entra proporciona métricas resumidas sobre la actividad de inicio de sesión de las aplicaciones.\n\nPermite ver rápidamente el número de inicios de sesión exitosos y fallidos, así como la tasa de éxito, sin necesidad de consultar registros detallados.\n\nLos registros de inicio de sesión muestran eventos individuales y requieren más esfuerzo para analizarlos.\n\nLas revisiones de acceso y los registros de auditoría no están diseñados para analizar métricas de uso de inicios de sesión de aplicaciones."
+},
+{
+  "id": 52,
+  "pregunta": "Tienes una suscripción de Microsoft 365 que contiene lo siguiente:\n\n- Un inquilino de Microsoft Entra con el plan de servicio Microsoft Entra ID P2\n- Un sitio de Microsoft SharePoint Online llamado Site1\n- Un equipo de Microsoft Teams llamado Team1\n\nNecesitas crear un flujo de trabajo de administración de derechos (entitlement management) para administrar Site1 y Team1.\n\n¿Qué debes hacer primero?",
+  "opciones": {
+    "A": "Configurar un registro de aplicación.",
+    "B": "Crear una unidad administrativa.",
+    "C": "Crear un paquete de acceso.",
+    "D": "Crear un catálogo."
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "En Microsoft Entra Entitlement Management, el primer paso para administrar recursos como sitios de SharePoint y equipos de Teams es crear un catálogo.\n\nLos catálogos sirven como contenedores donde se agregan recursos (grupos, aplicaciones y sitios) antes de crear paquetes de acceso.\n\nLos paquetes de acceso se crean posteriormente dentro del catálogo, no antes.\n\nLas unidades administrativas y los registros de aplicaciones no forman parte del flujo de trabajo de administración de derechos."
+},
+{
+  "id": 53,
+  "pregunta": "Tienes un inquilino de Azure Active Directory (Azure AD) que contiene los grupos que se muestran en la siguiente tabla.\n\nNombre | Tipo | Tipo de pertenencia\nGroup1 | Seguridad | Asignado\nGroup2 | Seguridad | Usuario dinámico\nGroup3 | Seguridad | Dispositivo dinámico\nGroup4 | Microsoft 365 | Asignado\nGroup5 | Microsoft 365 | Usuario dinámico\n\n¿Para qué grupos puedes crear una revisión de acceso?",
+  "opciones": {
+    "A": "Solo Group1",
+    "B": "Solo Group1 y Group4",
+    "C": "Solo Group1 y Group2",
+    "D": "Group1, Group2, Group4 y Group5 solamente",
+    "E": "Group1, Group2, Group3, Group4 y Group5"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Las revisiones de acceso en Microsoft Entra ID se pueden crear para grupos de seguridad y grupos de Microsoft 365 que tengan membresía asignada o dinámica de usuarios.\n\nGroup1 es un grupo de seguridad con membresía asignada, por lo que es compatible.\n\nGroup2 es un grupo de seguridad con usuarios dinámicos, lo cual también es compatible.\n\nGroup4 es un grupo de Microsoft 365 con membresía asignada y se puede revisar.\n\nGroup5 es un grupo de Microsoft 365 con usuarios dinámicos y también es compatible.\n\nGroup3 es un grupo dinámico de dispositivos, y las revisiones de acceso no admiten grupos basados en dispositivos.\n\nPor lo tanto, los grupos válidos son Group1, Group2, Group4 y Group5."
+},
+{
+  "id": 54,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene un usuario llamado User1. User1 es elegible para el rol de Administrador de aplicaciones.\n\nUser1 necesita configurar un nuevo grupo de conectores para un proxy de aplicaciones.\n\n¿Qué debes usar para activar el rol para User1?",
+  "opciones": {
+    "A": "el portal de Microsoft Defender for Cloud Apps",
+    "B": "el centro de administración de Microsoft 365",
+    "C": "el centro de administración de Azure Active Directory",
+    "D": "el portal de Microsoft 365 Defender"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "La activación de roles elegibles mediante Privileged Identity Management (PIM) se realiza desde el centro de administración de Microsoft Entra (anteriormente Azure Active Directory).\n\nDesde este portal, los usuarios pueden activar temporalmente los roles para los que son elegibles antes de realizar tareas administrativas.\n\nLos otros portales no permiten activar roles de Microsoft Entra ID mediante PIM.\n\nPor lo tanto, la opción correcta es usar el centro de administración de Azure Active Directory."
+},
+{
+  "id": 55,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5 que contiene una aplicación web llamada App1.\n\nA los usuarios invitados se les concede regularmente acceso a App1.\n\nNecesitas asegurarte de que los usuarios invitados que NO hayan accedido a App1 durante los últimos 30 días tengan su acceso eliminado. La solución debe minimizar el esfuerzo administrativo.\n\n¿Qué debes configurar?",
+  "opciones": {
+    "A": "una directiva de Acceso Condicional",
+    "B": "una directiva de cumplimiento",
+    "C": "una revisión de acceso para usuarios invitados",
+    "D": "una revisión de acceso para el acceso a aplicaciones"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Las revisiones de acceso para aplicaciones permiten evaluar periódicamente si los usuarios aún necesitan acceso a una aplicación específica.\n\nEstas revisiones pueden configurarse para identificar usuarios que no han iniciado sesión o utilizado la aplicación durante un período determinado y eliminar automáticamente su acceso.\n\nEsto cumple el requisito de eliminar accesos inactivos con un esfuerzo administrativo mínimo.\n\nLas directivas de Acceso Condicional y de cumplimiento no eliminan accesos basándose en inactividad histórica.\n\nPor lo tanto, la opción correcta es configurar una revisión de acceso para el acceso a aplicaciones."
+},
+{
+  "id": 56,
+  "pregunta": "Tienes un inquilino de Azure Active Directory (Azure AD) que utiliza directivas de acceso condicional.\n\nPlaneas usar un sistema de gestión de información y eventos de seguridad (SIEM) de terceros para analizar el uso del acceso condicional.\n\nNecesitas descargar el registro de Azure AD usando el portal administrativo. El archivo de registro debe contener los cambios en las directivas de acceso condicional.\n\n¿Qué debes exportar desde Azure AD?",
+  "opciones": {
+    "A": "los registros de auditoría en formato CSV",
+    "B": "los registros de inicio de sesión en formato CSV",
+    "C": "los registros de auditoría en formato JSON",
+    "D": "los registros de inicio de sesión en formato JSON"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Los cambios realizados en las directivas de acceso condicional se registran en los registros de auditoría de Azure AD.\n\nPara integrarse correctamente con herramientas SIEM de terceros, el formato JSON es el más adecuado, ya que conserva la estructura detallada de los eventos.\n\nLos registros de inicio de sesión muestran actividad de autenticación, pero no cambios de configuración de directivas.\n\nEl formato CSV no proporciona el nivel de detalle estructurado requerido para análisis avanzado en sistemas SIEM.\n\nPor lo tanto, se deben exportar los registros de auditoría en formato JSON."
+},
+{
+  "id": 57,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que contiene un paquete de acceso llamado Package1 y un usuario llamado User1. Package1 está configurado como se muestra en la siguiente exhibición.\n\nNecesitas asegurarte de que User1 pueda modificar la frecuencia de revisión de Package1. La solución debe usar el principio de privilegio mínimo.\n\n¿Qué rol debes asignar a User1?",
+  "imagen": "img/pregunta57.png",
+  "opciones": {
+    "A": "Administrador de roles con privilegios",
+    "B": "Administrador de proveedores de identidad externa",
+    "C": "Administrador de gobernanza de identidades",
+    "D": "Administrador de seguridad"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "El rol de Administrador de gobernanza de identidades permite administrar paquetes de acceso, revisiones de acceso y configuraciones relacionadas con Identity Governance en Microsoft Entra.\n\nModificar la frecuencia de revisión de un paquete de acceso forma parte de las tareas de gobernanza de identidades.\n\nEl rol de Administrador de roles con privilegios es más amplio de lo necesario y no sigue el principio de privilegio mínimo.\n\nEl Administrador de proveedores de identidad externa se centra en configuraciones de identidades externas, no en paquetes de acceso.\n\nEl Administrador de seguridad no administra directamente revisiones de acceso ni configuraciones de paquetes de acceso.\n\nPor lo tanto, el rol correcto es Administrador de gobernanza de identidades."
+},
+{
+  "id": 58,
+  "pregunta": "Tienes una suscripción de Azure llamada Sub1.\n\nCompras una licencia de Microsoft Entra Permissions Management.\n\nNecesitas integrar (onboard) Permissions Management.\n\n¿Qué dos acciones debes realizar? Cada respuesta correcta presenta parte de la solución.\n\nNOTA: Cada selección correcta vale un punto.",
+  "opciones": {
+    "A": "Implementar un proxy de aplicación de Microsoft Entra",
+    "B": "Desde Microsoft Entra Permissions Management, configurar la recopilación de datos",
+    "C": "Crear una asignación de rol para Sub1",
+    "D": "Desde el centro de administración de Microsoft Entra, configurar los ajustes de diagnóstico",
+    "E": "Desde el centro de administración de Microsoft Entra, crear un registro de aplicación",
+    "F": "Desde el portal de Azure, crear una regla de recopilación de datos (DCR)"
+  },
+  "respuestaCorrecta": ["B", "C"],
+  "explicacion": "Para integrar Microsoft Entra Permissions Management, primero se debe configurar la recopilación de datos desde el propio servicio para que pueda analizar permisos y actividades en la suscripción.\n\nAdemás, es necesario crear una asignación de rol en la suscripción de Azure para permitir que Permissions Management tenga acceso a los recursos que debe supervisar.\n\nNo es necesario implementar un proxy de aplicación, crear registros de aplicaciones ni configurar reglas de recopilación de datos en Azure Monitor para este proceso específico de incorporación.\n\nPor lo tanto, las acciones correctas son configurar la recopilación de datos y crear una asignación de rol para la suscripción."
+},
+{
+  "id": 59,
+  "pregunta": "Tienes una suscripción de Azure llamada Sub1 que contiene dos cuentas de almacenamiento llamadas storage1 y storage2 y los contenedores de blobs que se muestran en la siguiente tabla.\n\nSub1 contiene los usuarios que se muestran en la siguiente tabla.\n\nCondition1 tiene la siguiente definición.\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "imagen": "img/pregunta59.png",
+  "opciones": {
+    "A": "User1 puede leer el contenido de blob2.",
+    "B": "User1 puede leer el contenido de blob3.",
+    "C": "User2 puede leer el contenido de blob1."
+  },
+  "respuestaCorrecta": {
+    "A": "No",
+    "B": "Sí",
+    "C": "Sí"
+  },
+  "explicacion": "User1 tiene el rol Storage Blob Data Reader en el alcance de Sub1 con la condición Condition1 aplicada. Esta condición limita el acceso, por lo que User1 no puede leer blob2 en storage1, pero sí puede leer blob3 en storage2 según la definición de la condición.\n\nUser2 tiene el rol Storage Blob Data Owner en el alcance de storage1 con Condition2, lo que le permite acceder a los blobs dentro de esa cuenta de almacenamiento, incluyendo blob1.\n\nPor ello:\n\n• User1 no puede leer blob2.\n• User1 sí puede leer blob3.\n• User2 sí puede leer blob1."
+},
+{
+  "id": 60,
+  "pregunta": "Necesitas cumplir con los cambios planeados para el rol de Administrador de usuarios.\n\n¿Qué deberías hacer?",
+  "opciones": {
+    "A": "Crear una revisión de acceso.",
+    "B": "Crear una unidad administrativa.",
+    "C": "Modificar las asignaciones activas.",
+    "D": "Modificar la configuración del rol."
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Para aplicar cambios planificados al comportamiento y requisitos del rol de Administrador de usuarios, se deben modificar las configuraciones del rol en Privileged Identity Management (PIM).\n\nLas configuraciones del rol permiten definir aspectos como duración de activación, requisitos de MFA, justificación, aprobaciones y asignaciones.\n\nCrear revisiones de acceso solo sirve para validar accesos existentes.\n\nLas unidades administrativas organizan recursos, pero no cambian la configuración del rol.\n\nModificar asignaciones activas no ajusta los controles o políticas del rol.\n\nPor lo tanto, la acción correcta es modificar la configuración del rol."
+},
+{
+  "id": 61,
+  "pregunta": "Tienes un inquilino de Microsoft Entra llamado Contoso que contiene unos términos de uso (ToU) llamados Terms1 y un paquete de acceso. Los usuarios de Contoso colaboran con una organización externa llamada Fabrikam. Los usuarios de Fabrikam deben aceptar Terms1 antes de que se les permita usar el paquete de acceso.\n\nNecesitas identificar qué usuarios aceptaron o rechazaron Terms1.\n\n¿Qué deberías usar?",
+  "opciones": {
+    "A": "Los registros de inicio de sesión.",
+    "B": "El informe de uso e información.",
+    "C": "Los registros de aprovisionamiento.",
+    "D": "Los registros de auditoría."
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Los registros de auditoría de Microsoft Entra ID registran eventos administrativos y de gobernanza, incluyendo la aceptación o el rechazo de los términos de uso (ToU).\n\nLos registros de inicio de sesión solo muestran intentos de autenticación.\n\nEl informe de uso e información proporciona métricas de actividad, pero no eventos específicos de aceptación de ToU.\n\nLos registros de aprovisionamiento se centran en la creación y sincronización de cuentas.\n\nPor lo tanto, para identificar quién aceptó o rechazó Terms1, se deben usar los registros de auditoría."
+},
+{
+  "id": 62,
+  "pregunta": "Tienes una suscripción de Azure llamada Sub1 que usa Microsoft Entra Permissions Management. Sub1 contiene un usuario llamado User1. A User1 se le concedieron múltiples permisos en Sub1.\n\nNecesitas reemplazar todos los permisos concedidos a User1 por permisos de solo lectura. La solución debe minimizar el esfuerzo administrativo.\n\n¿Qué deberías hacer en la pestaña Remediation de Permissions Management?",
+  "opciones": {
+    "A": "Desde la subpestaña Role/Policy Template, crear una plantilla.",
+    "B": "Desde la subpestaña My Requests, crear una nueva solicitud.",
+    "C": "Desde la subpestaña Roles/Policies, crear un rol.",
+    "D": "Desde la subpestaña Permissions, usar una acción rápida."
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Las acciones rápidas (quick actions) en la pestaña Permissions de Microsoft Entra Permissions Management permiten corregir permisos excesivos de forma inmediata y automatizada, como reemplazar permisos existentes por permisos de solo lectura.\n\nLas plantillas de rol o política requieren configuración adicional y no son la forma más rápida de remediar permisos existentes.\n\nLas solicitudes en My Requests se usan para solicitar accesos, no para corregir permisos actuales.\n\nCrear roles manualmente tampoco minimiza el esfuerzo administrativo.\n\nPor lo tanto, la forma más eficiente es usar una acción rápida desde la subpestaña Permissions."
+},
+{
+  "id": 60,
+  "pregunta": "Tienes dos suscripciones de Azure llamadas Sub1 y Sub2 que están vinculadas a un inquilino de Microsoft Entra. El inquilino contiene tres grupos llamados Group1, Group2 y Group3.\n\nLas suscripciones contienen los recursos que se muestran en la siguiente tabla.\n\nNombre | Tipo | Suscripción\nVM1 | Máquina virtual | Sub1\nVM2 | Máquina virtual | Sub2\nAutomation1 | Cuenta de Azure Automation | Sub2\n\nEl inquilino contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Miembro de\nUser1 | Group1\nUser2 | Group2, Group3\nUser3 | Group3\n\nAdministras las suscripciones mediante Microsoft Entra Permissions Management. Permissions Management está configurado como se muestra en la siguiente tabla.\n\nNombre | Roles | Nombre del sistema de autorización | Solicitante para otras identidades\nGroup1 | Viewer | Sub1 | Ninguno\nGroup2 | Controller | Sub2 | User1\nGroup3 | Approver | Todos los actuales y futuros | Ninguno\n\nPara cada una de las siguientes afirmaciones, selecciona Sí si la afirmación es verdadera. De lo contrario, selecciona No.",
+  "opciones": {
+    "A": "User1 puede solicitar acceso a VM2 mediante Permissions Management.",
+    "B": "User2 puede crear una solicitud de acceso a Automation1 en nombre de User1.",
+    "C": "User3 puede aprobar solicitudes de acceso para VM2."
+  },
+  "respuestaCorrecta": {
+    "A": "No",
+    "B": "Sí",
+    "C": "Sí"
+  },
+  "explicacion": "User1 es miembro de Group1, que solo tiene el rol Viewer en Sub1. VM2 se encuentra en Sub2 y Group1 no tiene permisos ni capacidad de solicitud en esa suscripción, por lo que User1 no puede solicitar acceso a VM2.\n\nGroup2 tiene el rol Controller en Sub2 y está configurado para permitir que User1 sea solicitante para otras identidades. User2 es miembro de Group2, por lo que puede crear solicitudes de acceso en nombre de User1 para recursos de Sub2, incluyendo Automation1.\n\nGroup3 tiene el rol Approver para todos los sistemas actuales y futuros. User3 es miembro de Group3, por lo que puede aprobar solicitudes de acceso para recursos como VM2 en Sub2."
+},
+{
+  "id": 61,
+  "pregunta": "NOTA: Esta pregunta es parte de una serie de preguntas que presentan el mismo escenario. Cada pregunta de la serie contiene una solución única que podría cumplir los objetivos establecidos. Algunos conjuntos de preguntas pueden tener más de una solución correcta, mientras que otros podrían no tener una solución correcta.\n\nDespués de responder una pregunta en esta sección, NO podrás volver a ella. Como resultado, estas preguntas no aparecerán en la pantalla de revisión.\n\nUsas Azure Monitor para analizar los registros de actividad de Microsoft Entra ID.\n\nRecibes más de 100 alertas por correo electrónico cada día por intentos fallidos de inicio de sesión de usuarios de Microsoft Entra ID.\n\nNecesitas asegurarte de que un nuevo administrador de seguridad reciba las alertas en lugar de ti.\n\nSolución: Desde Azure Monitor, creas una regla de recopilación de datos.\n\n¿Esto cumple el objetivo?",
+  "opciones": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Las reglas de recopilación de datos en Azure Monitor se utilizan para definir qué datos se recopilan y a dónde se envían, pero no controlan la distribución de alertas por correo electrónico.\n\nPara cambiar quién recibe las alertas de intentos fallidos de inicio de sesión, se deben modificar las reglas de alerta o los grupos de acciones (Action Groups) en Azure Monitor.\n\nPor lo tanto, crear una regla de recopilación de datos no cumple el objetivo de redirigir las alertas al nuevo administrador de seguridad."
+},
+{
+  "id": 62,
+  "pregunta": "Necesitas resolver el problema de las invitaciones de usuarios invitados.\n\n¿Qué debes hacer para el inquilino de Microsoft Entra?",
+  "opciones": {
+    "A": "Configurar los ajustes de evaluación continua de acceso.",
+    "B": "Configurar una directiva de Acceso Condicional.",
+    "C": "Modificar la configuración de colaboración externa.",
+    "D": "Configurar los ajustes de revisiones de acceso."
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Las invitaciones de usuarios invitados se controlan mediante la configuración de colaboración externa en Microsoft Entra.\n\nEn esta sección se definen quién puede invitar usuarios externos, desde qué dominios se permiten las invitaciones y las restricciones aplicables a invitados.\n\nLas opciones de evaluación continua de acceso, acceso condicional y revisiones de acceso no gestionan directamente el proceso de invitación de usuarios externos.\n\nPor lo tanto, la acción correcta es modificar la configuración de colaboración externa."
+},
+{
+  "id": 63,
+  "pregunta": "Tienes una suscripción de Microsoft 365 E5.\n\nNecesitas asegurarte de que a los usuarios se les solicite aceptar un acuerdo personalizado de términos de uso (ToU) cuando inicien sesión en la suscripción.\n\n¿Qué debes configurar?",
+  "opciones": {
+    "A": "un paquete de acceso",
+    "B": "una directiva de Acceso Condicional",
+    "C": "un flujo de trabajo de ciclo de vida",
+    "D": "un método de autenticación"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Los términos de uso personalizados en Microsoft Entra se aplican mediante directivas de Acceso Condicional.\n\nEstas directivas permiten exigir que los usuarios acepten un acuerdo de ToU antes de poder acceder a los recursos cuando inician sesión.\n\nLos paquetes de acceso se usan para gobernanza de identidades, los flujos de ciclo de vida para automatización de usuarios y los métodos de autenticación para seguridad de inicio de sesión, pero ninguno fuerza la aceptación de términos de uso.\n\nPor lo tanto, la opción correcta es configurar una directiva de Acceso Condicional."
+},
+{
+  "id": 64,
+  "pregunta": "Tienes un inquilino de Azure Active Directory (Azure AD) llamado contoso.com que tiene aplicadas las directivas de Azure AD Identity Protection.\n\nCreas una instancia de Azure Sentinel y configuras el conector de Azure Active Directory.\n\nNecesitas asegurarte de que Azure Sentinel pueda generar incidentes basados en las alertas de riesgo generadas por Azure AD Identity Protection.\n\n¿Qué debes hacer primero?",
+  "opciones": {
+    "A": "Agregar un conector de datos de Microsoft Sentinel",
+    "B": "Configurar los ajustes de notificación en Azure AD Identity Protection",
+    "C": "Crear un playbook de Microsoft Sentinel",
+    "D": "Modificar la configuración de diagnósticos en Azure AD"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Para que Azure Sentinel pueda responder automáticamente a las alertas de riesgo generadas por Azure AD Identity Protection y generar incidentes de forma efectiva, primero se debe crear un playbook.\n\nLos playbooks permiten automatizar acciones cuando se detectan alertas o incidentes en Sentinel.\n\nAgregar conectores de datos y configurar diagnósticos permite recopilar información, pero no habilita la automatización de respuesta.\n\nLas configuraciones de notificación en Identity Protection solo controlan alertas por correo u otros avisos.\n\nPor lo tanto, el primer paso es crear un playbook de Microsoft Sentinel."
+},
+{
+  "id": 65,
+  "pregunta": "Necesitas modificar la configuración del rol de Administrador de usuarios para cumplir con los requisitos técnicos.\n\n¿Qué dos acciones debes realizar para el rol? Cada respuesta correcta presenta parte de la solución.\n\nNOTA: Cada selección correcta vale un punto.",
+  "opciones": {
+    "A": "Seleccionar Requerir justificación al activar",
+    "B": "Seleccionar Requerir información de ticket al activar",
+    "C": "Modificar la configuración de Expirar asignaciones elegibles después de",
+    "D": "Establecer todas las asignaciones como Elegibles",
+    "E": "Establecer todas las asignaciones como Activas"
+  },
+  "respuestaCorrecta": ["C", "D"],
+  "explicacion": "Modificar la configuración de expiración de las asignaciones elegibles permite controlar cuánto tiempo los usuarios pueden mantener la elegibilidad para el rol, lo cual es un requisito común en escenarios de Privileged Identity Management (PIM).\n\nEstablecer todas las asignaciones como elegibles garantiza que los usuarios no tengan privilegios permanentes y deban activar el rol cuando lo necesiten, siguiendo el principio de mínimo privilegio.\n\nLas opciones A y B solo agregan controles adicionales durante la activación, pero no cumplen por sí mismas con los cambios estructurales requeridos.\n\nLa opción E no es correcta porque mantener asignaciones activas va en contra del modelo de acceso justo a tiempo que se busca con PIM."
+},
+{
+  "id": 66,
+  "pregunta": "Tienes un inquilino de Microsoft 365.\n\nEl informe de actividad de inicios de sesión muestra que un contratista externo inició sesión en el centro de administración de Exchange.\n\nNecesitas revisar el acceso al centro de administración de Exchange al final de cada mes y bloquear los inicios de sesión si es necesario.\n\n¿Qué deberías crear?",
+  "opciones": {
+    "A": "Un paquete de acceso dirigido a usuarios fuera de tu directorio",
+    "B": "Un paquete de acceso dirigido a usuarios dentro de tu directorio",
+    "C": "Una revisión de acceso basada en grupos dirigida a usuarios invitados",
+    "D": "Una revisión de acceso basada en aplicaciones dirigida a usuarios invitados"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "El escenario requiere revisar periódicamente el acceso de usuarios externos (invitados) al centro de administración de Exchange y poder revocar dicho acceso si ya no es necesario.\n\nLas revisiones de acceso basadas en grupos permiten evaluar de forma recurrente la pertenencia de usuarios invitados y removerlos automáticamente si no deben conservar el acceso.\n\nLos paquetes de acceso se utilizan principalmente para otorgar acceso, no para revisar y revocar accesos existentes de forma periódica.\n\nUna revisión basada en aplicaciones se usa cuando se quiere revisar directamente el acceso a una aplicación empresarial específica, pero en este caso el acceso se controla típicamente mediante grupos administrativos.\n\nPor ello, la opción correcta es crear una revisión de acceso basada en grupos dirigida a usuarios invitados."
+},
+{
+  "id": 67,
+  "pregunta": "Tienes un inquilino de Microsoft Entra que tiene una licencia de Microsoft Entra ID P2.\n\nCreas un área de trabajo de Log Analytics.\n\nNecesitas asegurarte de que puedas ver la información del registro de auditoría de Microsoft Entra ID usando Azure Monitor.\n\n¿Qué deberías hacer primero?",
+  "opciones": {
+    "A": "Modificar la configuración de diagnóstico para Microsoft Entra ID",
+    "B": "Ejecutar el cmdlet Update-MgOrganization",
+    "C": "Ejecutar el cmdlet Update-MgDomain",
+    "D": "Crear un libro de trabajo (workbook) de Microsoft Entra ID"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Para que los registros de auditoría de Microsoft Entra ID estén disponibles en Azure Monitor y en el área de trabajo de Log Analytics, primero se deben configurar los ajustes de diagnóstico.\n\nLa configuración de diagnóstico permite enviar los registros de auditoría y otros datos de actividad directamente al workspace de Log Analytics.\n\nLos cmdlets Update-MgOrganization y Update-MgDomain no están relacionados con la exportación de registros de auditoría.\n\nLos workbooks se usan para visualizar datos, pero no habilitan la recopilación de los registros.\n\nPor lo tanto, el primer paso correcto es modificar la configuración de diagnóstico para Microsoft Entra ID."
+},
+{
+  "id": 68,
+  "pregunta": "Necesitas modificar la configuración del rol de Administrador de usuarios para cumplir con los requisitos técnicos.\n\n¿Qué dos acciones deberías realizar para el rol? Cada respuesta correcta presenta parte de la solución.\n\nNOTA: Cada selección correcta vale un punto.",
+  "opciones": {
+    "A": "Seleccionar Requerir justificación al activar",
+    "B": "Seleccionar Requerir información de ticket al activar",
+    "C": "Modificar la configuración de Expirar asignaciones elegibles después de",
+    "D": "Establecer todas las asignaciones como Elegibles",
+    "E": "Establecer todas las asignaciones como Activas"
+  },
+  "respuestaCorrecta": ["A", "D"],
+  "explicacion": "Requerir justificación al activar agrega un control adicional de seguridad cuando los usuarios elevan privilegios mediante PIM, cumpliendo con los requisitos técnicos de control y auditoría.\n\nEstablecer todas las asignaciones como Elegibles garantiza que los usuarios no tengan privilegios permanentes y deban activar el rol cuando lo necesiten, aplicando el principio de privilegio mínimo.\n\nRequerir información de ticket no es necesario para cumplir los requisitos planteados.\n\nModificar la expiración de asignaciones elegibles no es parte obligatoria de la solución técnica indicada.\n\nEstablecer asignaciones como Activas va en contra del modelo de acceso just-in-time de PIM."
+},
+{
+  "id": 69,
+  "pregunta": "Tu empresa implementó recientemente Microsoft Entra Privileged Identity Management (PIM).\n\nMientras revisas los roles en PIM, descubres que los 15 usuarios del departamento de TI en la empresa tienen derechos permanentes de Administrador de seguridad.\n\nNecesitas asegurarte de que los usuarios del departamento de TI solo tengan acceso al rol de Administrador de seguridad cuando sea necesario.\n\n¿Qué deberías configurar para la asignación del rol de Administrador de seguridad?",
+  "opciones": {
+    "A": "Expirar las asignaciones elegibles después desde los detalles de configuración del rol",
+    "B": "Expirar las asignaciones activas después desde los detalles de configuración del rol",
+    "C": "Tipo de asignación como Activa",
+    "D": "Tipo de asignación como Elegible"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Configurar el tipo de asignación como Elegible permite que los usuarios no tengan privilegios permanentes y solo activen el rol de Administrador de seguridad cuando lo necesiten mediante PIM.\n\nEsto garantiza acceso bajo demanda y aplica el principio de privilegio mínimo.\n\nLas asignaciones activas otorgan permisos permanentes, lo cual no cumple con el objetivo.\n\nLas configuraciones de expiración por sí solas no eliminan el acceso permanente si el rol sigue siendo activo."
+},
+{
+  "id": 70,
+  "pregunta": "Tienes una suscripción de Azure que contiene los recursos que se muestran en la siguiente tabla.\n\nNombre | Tipo\nGroup1 | Grupo que tiene el tipo de pertenencia Asignada\nApp1 | Aplicación empresarial en Microsoft Entra ID\nContributor | Rol de suscripción de Azure\nRole1 | Rol de Microsoft Entra\n\n¿Para cuáles recursos puedes crear una revisión de acceso?",
+  "opciones": {
+    "A": "Solo Group1, Role1 y Contributor",
+    "B": "Solo Group1",
+    "C": "Group1, App1, Contributor y Role1",
+    "D": "Solo Role1 y Contributor"
+  },
+  "respuestaCorrecta": "C",
+  "explicacion": "Las revisiones de acceso de Microsoft Entra admiten los siguientes tipos de recursos:\n\n• Grupos con pertenencia asignada\n• Aplicaciones empresariales\n• Roles de Azure (como Contributor)\n• Roles de Microsoft Entra\n\nPor lo tanto, se pueden crear revisiones de acceso para Group1, App1, Contributor y Role1.\n\nLas demás opciones excluyen recursos que sí son compatibles con las revisiones de acceso."
+},
+{
+  "id": 71,
+  "pregunta": "Tienes una suscripción de Microsoft 365 que contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Rol\nUser1 | Administrador global\nUser2 | Administrador de usuarios\nUser3 | Administrador de grupos\nUser4 | Ninguno\n\nDesde el inquilino, configuras una directiva de nomenclatura para grupos.\n\n¿Qué usuarios se ven afectados por la directiva de nomenclatura?",
+  "opciones": {
+    "A": "Solo User2",
+    "B": "Solo User3",
+    "C": "Solo User2 y User3",
+    "D": "Solo User3 y User4",
+    "E": "Solo User1, User2 y User3",
+    "F": "User1, User2, User3 y User4"
+  },
+  "respuestaCorrecta": "D",
+  "explicacion": "Las directivas de nomenclatura de grupos en Microsoft Entra ID se aplican a los usuarios que crean grupos, excepto a los administradores globales y a los administradores de usuarios.\n\nUser1 es Administrador global, por lo que está exento.\n\nUser2 es Administrador de usuarios, por lo que también está exento.\n\nUser3 es Administrador de grupos y sí está sujeto a la directiva.\n\nUser4 no tiene rol administrativo y también está sujeto a la directiva.\n\nPor lo tanto, los usuarios afectados son User3 y User4."
+},
+{
+  "id": 72,
+  "pregunta": "NOTA: Esta pregunta es parte de una serie de preguntas que presentan el mismo escenario. Cada pregunta de la serie contiene una solución única que podría cumplir los objetivos establecidos. Algunos conjuntos de preguntas pueden tener más de una solución correcta, mientras que otros podrían no tener una solución correcta.\n\nDespués de responder una pregunta en esta sección, NO podrás volver a ella. Como resultado, estas preguntas no aparecerán en la pantalla de revisión.\n\nTienes un inquilino de Microsoft 365.\n\nTienes 100 administradores de TI que están organizados en 10 departamentos.\n\nCreas la revisión de acceso que se muestra en la exhibición. (Haz clic en la pestaña Exhibición.)\n\nDescubres que todas las solicitudes de revisión de acceso son recibidas por Megan Bowen.\n\nNecesitas asegurarte de que el administrador de cada departamento reciba las revisiones de acceso de su respectivo departamento.\n\nSolución: Creas una revisión de acceso independiente para cada rol.\n\n¿Esto cumple el objetivo?",
+  "imagen": "img/pregunta72.png",
+  "opciones": {
+    "A": "Sí",
+    "B": "No"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Crear una revisión de acceso independiente para cada rol no garantiza que los gerentes de cada departamento reciban únicamente las revisiones correspondientes a su propio departamento.\n\nEl problema original está relacionado con la asignación de revisores y no con la separación por roles.\n\nPara cumplir el objetivo, se deben configurar revisores basados en los administradores de cada departamento, no múltiples revisiones por rol.\n\nPor lo tanto, la solución propuesta no cumple el objetivo."
+},
+{
+  "id": 73,
+  "pregunta": "Tienes 2,500 usuarios a los que se les asignaron licencias de Microsoft Office 365 Enterprise E3. Las licencias están asignadas a usuarios individuales.\n\nDesde el panel Grupos en el centro de administración de Microsoft Entra, asignas licencias de Microsoft Office 365 Enterprise E5 a un grupo que incluye a todos los usuarios.\n\nNecesitas quitar las licencias de Office 365 Enterprise E3 de los usuarios usando la menor cantidad de esfuerzo administrativo.\n\n¿Qué deberías usar?",
+  "opciones": {
+    "A": "El panel Licencias en el centro de administración de Microsoft Entra",
+    "B": "El cmdlet Set-WindowsProductKey",
+    "C": "El panel de Identity Governance en el centro de administración de Microsoft Entra",
+    "D": "El cmdlet Update-MgUser"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "El panel Licencias en el centro de administración de Microsoft Entra permite administrar directamente las asignaciones de licencias de los usuarios.\n\nDado que las licencias E3 estaban asignadas individualmente, se pueden quitar de forma masiva desde esta sección con un esfuerzo administrativo mínimo.\n\nLos cmdlets de PowerShell y las configuraciones de Identity Governance no son necesarios para esta tarea."
+},
+{
+  "id": 74,
+  "pregunta": "Tienes un inquilino de Azure Active Directory (Azure AD) que contiene los usuarios que se muestran en la siguiente tabla.\n\nNombre | Tipo | Miembro de\nUser1 | Miembro | Group1\nUser2 | Miembro | Group1\nUser3 | Invitado | Group1\n\nUser1 es el propietario de Group1.\n\nCreas una revisión de acceso que tiene las siguientes configuraciones:\n\n- Usuarios a revisar: Miembros de un grupo\n- Alcance: Todos\n- Grupo: Group1\n- Revisores: Miembros (auto revisión)\n\n¿Qué usuarios pueden realizar revisiones de acceso para User3?",
+  "opciones": {
+    "A": "User1, User2 y User3",
+    "B": "Solo User3",
+    "C": "Solo User1",
+    "D": "Solo User1 y User2"
+  },
+  "respuestaCorrecta": "B",
+  "explicacion": "Cuando los revisores se configuran como Miembros (auto revisión), cada usuario revisa su propio acceso.\n\nEsto significa que cada miembro del grupo solo puede revisar su propio acceso y no el de otros usuarios.\n\nPor lo tanto, únicamente User3 puede realizar la revisión de acceso correspondiente a User3."
+},
+{
+  "id": 75,
+  "pregunta": "Tienes un inquilino de Microsoft 365.\n\nEl inquilino de Azure Active Directory (Azure AD) se sincroniza con un dominio de Active Directory local.\n\nPlaneas crear una cuenta administrativa de acceso de emergencia llamada Emergency1. A Emergency1 se le asignará el rol de Administrador global en Azure AD. Emergency1 se usará en caso de fallas en la funcionalidad de Azure AD y en la infraestructura local.\n\nNecesitas reducir la probabilidad de que Emergency1 sea bloqueada para iniciar sesión durante una emergencia.\n\n¿Qué deberías hacer?",
+  "opciones": {
+    "A": "Configurar Azure Monitor para generar una alerta si Emergency1 es modificada o inicia sesión",
+    "B": "Requerir la activación mediante Azure AD Privileged Identity Management (PIM) del rol de Administrador global para Emergency1",
+    "C": "Configurar una directiva de acceso condicional para restringir las ubicaciones de inicio de sesión de Emergency1 solo a la red corporativa",
+    "D": "Configurar una directiva de acceso condicional para requerir autenticación multifactor (MFA) para Emergency1"
+  },
+  "respuestaCorrecta": "A",
+  "explicacion": "Las cuentas de acceso de emergencia deben poder iniciar sesión sin depender de controles que puedan fallar, como MFA, PIM o restricciones de ubicación.\n\nConfigurar Azure Monitor para generar alertas cuando la cuenta se modifique o se use permite supervisarla sin afectar su disponibilidad durante emergencias.\n\nLas opciones B, C y D podrían impedir el acceso en situaciones críticas."
+}
+
+
+
+
+]
